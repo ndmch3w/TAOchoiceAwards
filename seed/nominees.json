@@ -1,0 +1,628 @@
+{
+  "source": "Nominees/Đề cử vòng 1 TaoChoice Awards 2025.xlsx",
+  "categories": [
+    {
+      "slug": "word-of-the-year",
+      "name": "Word of the year",
+      "description": "",
+      "nominees": [
+        {
+          "name": "Lọ",
+          "description": ""
+        },
+        {
+          "name": "Xuất",
+          "description": ""
+        },
+        {
+          "name": "Bruh",
+          "description": ""
+        },
+        {
+          "name": "67",
+          "description": ""
+        },
+        {
+          "name": "Lỏ",
+          "description": ""
+        },
+        {
+          "name": "36",
+          "description": ""
+        },
+        {
+          "name": "Tung Tung Tung Sahur",
+          "description": ""
+        },
+        {
+          "name": "18",
+          "description": ""
+        },
+        {
+          "name": "Lạy bố",
+          "description": ""
+        },
+        {
+          "name": "ra dại",
+          "description": ""
+        },
+        {
+          "name": "gay",
+          "description": ""
+        },
+        {
+          "name": "bà già",
+          "description": ""
+        },
+        {
+          "name": "pịa",
+          "description": ""
+        },
+        {
+          "name": "pes",
+          "description": ""
+        },
+        {
+          "name": "hẹ hẹ hẹ",
+          "description": ""
+        },
+        {
+          "name": "wtf",
+          "description": ""
+        },
+        {
+          "name": "A di da phat",
+          "description": ""
+        },
+        {
+          "name": "cơn sặc",
+          "description": ""
+        },
+        {
+          "name": "skibidi",
+          "description": ""
+        },
+        {
+          "name": "HDPE là ngon nuôn",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "slug": "bai-hat-cua-nam",
+      "name": "Bài hát của năm",
+      "description": "",
+      "nominees": [
+        {
+          "name": "Mời Em - Wrxdie",
+          "description": ""
+        },
+        {
+          "name": "Sớm muộn thì",
+          "description": ""
+        },
+        {
+          "name": "Trình",
+          "description": ""
+        },
+        {
+          "name": "In love",
+          "description": ""
+        },
+        {
+          "name": "Cách yêu đúng điệu",
+          "description": ""
+        },
+        {
+          "name": "Thu Đợi",
+          "description": ""
+        },
+        {
+          "name": "E là đôn chề",
+          "description": ""
+        },
+        {
+          "name": "Hẹn hò nhưng không yêu",
+          "description": ""
+        },
+        {
+          "name": "E là không thể",
+          "description": ""
+        },
+        {
+          "name": "Thiên ngự nguyên - Guccibi",
+          "description": ""
+        },
+        {
+          "name": "Vỗ tay",
+          "description": ""
+        },
+        {
+          "name": "Người đầu tiên",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "slug": "nghe-si-cua-nam",
+      "name": "Nghệ sĩ của năm",
+      "description": "",
+      "nominees": [
+        {
+          "name": "Justatee",
+          "description": ""
+        },
+        {
+          "name": "Wrxdie",
+          "description": ""
+        },
+        {
+          "name": "Hieuthuhai",
+          "description": ""
+        },
+        {
+          "name": "Robber",
+          "description": ""
+        },
+        {
+          "name": "J97",
+          "description": ""
+        },
+        {
+          "name": "Cortis",
+          "description": ""
+        },
+        {
+          "name": "Bình Gold",
+          "description": ""
+        },
+        {
+          "name": "Phương Ly",
+          "description": ""
+        },
+        {
+          "name": "Viruss",
+          "description": ""
+        },
+        {
+          "name": "Xuanpac",
+          "description": ""
+        },
+        {
+          "name": "Phúc Du",
+          "description": ""
+        },
+        {
+          "name": "Buitruonglinh",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "slug": "anime-cua-nam",
+      "name": "Anime của năm",
+      "description": "",
+      "nominees": [
+        {
+          "name": "Thanh Gươm Diệt Quỷ: Vô Hạn Thành",
+          "description": ""
+        },
+        {
+          "name": "Thám tử đã chết",
+          "description": ""
+        },
+        {
+          "name": "My Dress-Up Darling S2",
+          "description": ""
+        },
+        {
+          "name": "Dandadan S2",
+          "description": ""
+        },
+        {
+          "name": "Grand Blue S2",
+          "description": ""
+        },
+        {
+          "name": "Kaoru Hana wa Rin to Saku",
+          "description": ""
+        },
+        {
+          "name": "Gachiakuta",
+          "description": ""
+        },
+        {
+          "name": "Blue Lock",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "slug": "dai-su-truyen-cam-hung",
+      "name": "Đại sứ truyền cảm hứng",
+      "description": "",
+      "nominees": [
+        {
+          "name": "Anh Thà",
+          "description": ""
+        },
+        {
+          "name": "Độ Mixi (cao bằng bộ PC)",
+          "description": ""
+        },
+        {
+          "name": "Tú Sena",
+          "description": ""
+        },
+        {
+          "name": "Yo Bae",
+          "description": ""
+        },
+        {
+          "name": "Người Thanh Hoá",
+          "description": ""
+        },
+        {
+          "name": "Anh Bưởi",
+          "description": ""
+        },
+        {
+          "name": "Võ Tú Dương và điều đặc biệt của anh ý",
+          "description": ""
+        },
+        {
+          "name": "Trình Hà Lân",
+          "description": ""
+        },
+        {
+          "name": "Lệ Tổ",
+          "description": ""
+        },
+        {
+          "name": "Quang Linh Vlogs",
+          "description": ""
+        },
+        {
+          "name": "Tô Lâm",
+          "description": ""
+        },
+        {
+          "name": "Kim Sang Sik",
+          "description": ""
+        },
+        {
+          "name": "Tự truyền",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "slug": "thanh-tuu-cua-nam",
+      "name": "Thành tựu của năm",
+      "description": "",
+      "nominees": [
+        {
+          "name": "Chicung bị đá",
+          "description": ""
+        },
+        {
+          "name": "Mson tốt nghiệp CPA 3.19",
+          "description": ""
+        },
+        {
+          "name": "Chuỗi 2 năm què của Hoà Đình",
+          "description": ""
+        },
+        {
+          "name": "Chen chưa quên nyc",
+          "description": ""
+        },
+        {
+          "name": "Hoàng Diệu Linh chuyển nhượng sang giải Hà Lan (Eredivisie)",
+          "description": ""
+        },
+        {
+          "name": "Vũ Phan quay lại máng trường Kim Liên",
+          "description": ""
+        },
+        {
+          "name": "Duy đầu quân cho Samsung",
+          "description": ""
+        },
+        {
+          "name": "Hoà Đình nổ hũ nửa tỏi",
+          "description": ""
+        },
+        {
+          "name": "Chicung tham quan đảo khỉ Cần Giờ cùng Anh Phan và LowG",
+          "description": ""
+        },
+        {
+          "name": "Mson 2 tháng k đi chơi với bạn bè (có thể là nhiều hơn)",
+          "description": ""
+        },
+        {
+          "name": "Anh trai Đại Minh đạt Best Presentation Award",
+          "description": ""
+        },
+        {
+          "name": "Duy chào đón mẹ về từ Ninh Bình",
+          "description": ""
+        },
+        {
+          "name": "Thực tập Kim Liên",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "slug": "top-1-spammer-lo",
+      "name": "Top 1 spammer lỏ",
+      "description": "",
+      "nominees": [
+        {
+          "name": "MSon",
+          "description": ""
+        },
+        {
+          "name": "Chen",
+          "description": ""
+        },
+        {
+          "name": "Chicung",
+          "description": ""
+        },
+        {
+          "name": "Hoà Đình",
+          "description": ""
+        },
+        {
+          "name": "Duy",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "slug": "phim-cua-nam",
+      "name": "Phim của năm",
+      "description": "",
+      "nominees": [
+        {
+          "name": "Cô hầu gái",
+          "description": ""
+        },
+        {
+          "name": "Squirt Games",
+          "description": ""
+        },
+        {
+          "name": "Phim Bỉ",
+          "description": ""
+        },
+        {
+          "name": "Bộ tứ báo thủ",
+          "description": ""
+        },
+        {
+          "name": "Đội trưởng Mĩ Đen",
+          "description": ""
+        },
+        {
+          "name": "Minecraft",
+          "description": ""
+        },
+        {
+          "name": "Phim sếch xem ở QB (Midsommar)",
+          "description": ""
+        },
+        {
+          "name": "Stranger Things",
+          "description": ""
+        },
+        {
+          "name": "Zootopia 2",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "slug": "doi-tuyen-cua-nam",
+      "name": "Đội tuyển của năm",
+      "description": "",
+      "nominees": [
+        {
+          "name": "MU",
+          "description": ""
+        },
+        {
+          "name": "Chelsea",
+          "description": ""
+        },
+        {
+          "name": "U22/ĐTQG Việt Nam",
+          "description": ""
+        },
+        {
+          "name": "T1",
+          "description": ""
+        },
+        {
+          "name": "SGP",
+          "description": ""
+        },
+        {
+          "name": "FPTxFL",
+          "description": ""
+        },
+        {
+          "name": "PUBG VN National Team",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "slug": "mon-an-cua-nam",
+      "name": "Món ăn của năm",
+      "description": "",
+      "nominees": [
+        {
+          "name": "Pịa",
+          "description": ""
+        },
+        {
+          "name": "Bia (Beer)",
+          "description": ""
+        },
+        {
+          "name": "Lẩu bắp bò thầy Vương bao",
+          "description": ""
+        },
+        {
+          "name": "Bánh kem tặng thầy Vương",
+          "description": ""
+        },
+        {
+          "name": "Cứt anh em (Chicken Bros)",
+          "description": ""
+        },
+        {
+          "name": "Kẹo rau Kera",
+          "description": ""
+        },
+        {
+          "name": "Sydney Sweeney",
+          "description": ""
+        },
+        {
+          "name": "Rau má",
+          "description": ""
+        },
+        {
+          "name": "Nem chua",
+          "description": ""
+        },
+        {
+          "name": "Bánh đúc thầy Vương",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "slug": "the-thao-cua-nam",
+      "name": "Thể thao của năm",
+      "description": "",
+      "nominees": [
+        {
+          "name": "Cầu lông",
+          "description": ""
+        },
+        {
+          "name": "Bida",
+          "description": ""
+        },
+        {
+          "name": "PES/Bóng đá",
+          "description": ""
+        },
+        {
+          "name": "Bơi lội",
+          "description": ""
+        },
+        {
+          "name": "Chạy bộ (Đi bộ)",
+          "description": ""
+        },
+        {
+          "name": "Đạp xe",
+          "description": ""
+        },
+        {
+          "name": "Gym",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "slug": "show-of-the-year",
+      "name": "Show of the year",
+      "description": "",
+      "nominees": [
+        {
+          "name": "Chuyển động 24h",
+          "description": ""
+        },
+        {
+          "name": "EXSH",
+          "description": ""
+        },
+        {
+          "name": "ATSH mùa 2",
+          "description": ""
+        },
+        {
+          "name": "Gia đình Haha bắt đầu nha",
+          "description": ""
+        },
+        {
+          "name": "Seagames 33",
+          "description": ""
+        },
+        {
+          "name": "Tân binh toàn năng",
+          "description": ""
+        },
+        {
+          "name": "Running Man",
+          "description": ""
+        },
+        {
+          "name": "Single's inferno",
+          "description": ""
+        },
+        {
+          "name": "Chị đẹp đạp gió",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "slug": "game-of-the-year",
+      "name": "Game of the year",
+      "description": "",
+      "nominees": [
+        {
+          "name": "Liên Quân Mobile",
+          "description": ""
+        },
+        {
+          "name": "Geoguessr",
+          "description": ""
+        },
+        {
+          "name": "The Ghost",
+          "description": ""
+        },
+        {
+          "name": "Brother Hai's Pho Restaurant",
+          "description": ""
+        },
+        {
+          "name": "PES",
+          "description": ""
+        },
+        {
+          "name": "Tiki-taka-toe",
+          "description": ""
+        },
+        {
+          "name": "Quiz.com",
+          "description": ""
+        },
+        {
+          "name": "Liqi",
+          "description": ""
+        }
+      ]
+    }
+  ]
+}

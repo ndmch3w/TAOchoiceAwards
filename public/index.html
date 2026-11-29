@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TAOChoice Awards 2025</title>
+  <meta name="description" content="Cổng bình chọn TAOChoice Awards 2025">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#/" aria-label="TAOChoice Awards 2025 — trang chủ">
+      <span class="logo-name">TAOChoice</span>
+      <span class="logo-sub">Awards 2025</span>
+    </a>
+    <nav class="site-nav" aria-label="Điều hướng chính">
+      <a href="#/hang-muc">Hạng mục</a>
+      <a href="#/the-le">Thể lệ</a>
+    </nav>
+    <div class="site-user" id="userArea"></div>
+  </header>
+
+  <main id="view" tabindex="-1">
+    <p class="loading">Đang tải…</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span class="footer-brand">TAOChoice Awards 2025</span>
+      <span class="footer-note">Mỗi hạng mục · mỗi lượt 1 phiếu · 4 giờ một lượt</span>
+    </div>
+  </footer>
+
+  <!-- Đăng nhập -->
+  <dialog class="dialog" id="loginDialog" aria-labelledby="loginTitle">
+    <form class="dialog-body" id="loginForm" autocomplete="on">
+      <button type="button" class="dialog-close" data-close aria-label="Đóng">×</button>
+      <p class="eyebrow">TAOChoice Awards 2025</p>
+      <h2 id="loginTitle">Đăng nhập để bình chọn</h2>
+      <p class="dialog-hint">Dùng tài khoản do ban tổ chức cấp.</p>
+      <label class="field">
+        <span>Tên đăng nhập</span>
+        <input name="username" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" required>
+      </label>
+      <label class="field">
+        <span>Mật khẩu</span>
+        <input name="password" type="password" autocomplete="current-password" required>
+      </label>
+      <p class="form-error" id="loginError" role="alert" hidden></p>
+      <button type="submit" class="btn btn-solid btn-block">Đăng nhập</button>
+    </form>
+  </dialog>
+
+  <!-- Đổi mật khẩu -->
+  <dialog class="dialog" id="passwordDialog" aria-labelledby="passwordTitle">
+    <form class="dialog-body" id="passwordForm">
+      <button type="button" class="dialog-close" data-close aria-label="Đóng">×</button>
+      <h2 id="passwordTitle">Đổi mật khẩu</h2>
+      <label class="field">
+        <span>Mật khẩu hiện tại</span>
+        <input name="current" type="password" autocomplete="current-password" required>
+      </label>
+      <label class="field">
+        <span>Mật khẩu mới (ít nhất 6 ký tự)</span>
+        <input name="next" type="password" autocomplete="new-password" minlength="6" required>
+      </label>
+      <p class="form-error" id="passwordError" role="alert" hidden></p>
+      <button type="submit" class="btn btn-solid btn-block">Lưu mật khẩu mới</button>
+    </form>
+  </dialog>
+
+  <!-- Chi tiết đề cử -->
+  <dialog class="dialog dialog-wide" id="nomineeDialog" aria-label="Chi tiết đề cử">
+    <div class="dialog-body nominee-detail" id="nomineeDetail"></div>
+  </dialog>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>

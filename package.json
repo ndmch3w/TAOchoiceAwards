@@ -1,0 +1,13 @@
+{
+  "name": "taochoice-awards",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Trang bình chọn TAOChoice Awards 2025",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}
