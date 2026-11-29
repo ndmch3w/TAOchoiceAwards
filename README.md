@@ -1,4 +1,4 @@
-# TAOChoice Awards 2025 — trang bình chọn
+# TAOChoice Awards 2026 — trang bình chọn
 
 ## Chạy
 

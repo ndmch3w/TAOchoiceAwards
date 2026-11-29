@@ -256,13 +256,21 @@ function renderHome() {
   progressBar.style.width = total ? `${(done / total) * 100}%` : '0%';
 
   view.replaceChildren(
+    h('div', { class: 'banner' },
+      h('img', {
+        src: '/img/banner-2000.jpg',
+        srcset: '/img/banner-1000.jpg 1000w, /img/banner-2000.jpg 2000w',
+        sizes: '100vw',
+        width: 2000,
+        height: 728,
+        alt: 'TAOChoice Awards 2026 — Vinh danh những dấu ấn của năm 2026',
+      })),
+
     h('section', { class: 'hero' },
       h('div', { class: 'hero-inner' },
+        h('h1', { class: 'visually-hidden' }, 'TAOChoice Awards 2026'),
         h('p', { class: 'eyebrow' }, 'Cổng bình chọn · Vòng 1'),
-        h('h1', { class: 'hero-title' },
-          h('span', null, 'TAOChoice'),
-          h('span', null, 'Awards ', h('em', null, '2025'))),
-        h('p', { class: 'hero-tagline' }, 'Vinh danh những cái tên, khoảnh khắc và câu chuyện làm nên năm 2025 của chúng ta.'),
+        h('p', { class: 'hero-tagline' }, 'Vinh danh những cái tên, khoảnh khắc và câu chuyện làm nên năm 2026 của chúng ta.'),
         h('div', { class: 'hero-actions' },
           h('a', { class: 'btn btn-solid', href: '#/hang-muc' }, 'Các hạng mục đề cử'),
           h('a', { class: 'btn', href: '#/the-le' }, 'Thể lệ bình chọn')),
@@ -361,10 +369,10 @@ function render({ keepScroll = false } = {}) {
   const cat = parts[0] === 'hang-muc' && parts[1] ? state.categories.find((c) => c.slug === parts[1]) : null;
 
   if (cat) {
-    document.title = `${cat.name} · TAOChoice Awards 2025`;
+    document.title = `${cat.name} · TAOChoice Awards 2026`;
     renderCategory(cat);
   } else {
-    document.title = 'TAOChoice Awards 2025';
+    document.title = 'TAOChoice Awards 2026';
     renderHome();
   }
   if (nomineeDialog.open && openDetail) showNominee(openDetail.cat, openDetail.nominee);

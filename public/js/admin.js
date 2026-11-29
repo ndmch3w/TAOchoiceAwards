@@ -53,7 +53,7 @@ async function start() {
   view.replaceChildren(
     h('div', { class: 'admin' },
       h('h1', { class: 'admin-title' }, 'Quản trị'),
-      h('p', { class: 'admin-sub' }, 'TAOChoice Awards 2025 — số phiếu, tài khoản và nội dung đề cử.'),
+      h('p', { class: 'admin-sub' }, 'TAOChoice Awards 2026 — số phiếu, tài khoản và nội dung đề cử.'),
       h('div', { class: 'tabs', role: 'tablist', id: 'tabs' },
         TABS.map((tab) => h('button', {
           type: 'button', role: 'tab', dataset: { tab: tab.id },
@@ -103,7 +103,7 @@ function renderGate() {
       }
     },
   },
-    h('p', { class: 'eyebrow' }, 'TAOChoice Awards 2025'),
+    h('p', { class: 'eyebrow' }, 'TAOChoice Awards 2026'),
     h('h1', null, 'Đăng nhập quản trị'),
     me && h('p', { class: 'form-error' }, `Tài khoản “${me.username}” không có quyền quản trị. Hãy đăng nhập bằng tài khoản quản trị.`),
     h('label', { class: 'field' }, h('span', null, 'Tên đăng nhập'),

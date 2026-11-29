@@ -2,7 +2,7 @@
   "name": "taochoice-awards",
   "version": "1.0.0",
   "private": true,
-  "description": "Trang bình chọn TAOChoice Awards 2025",
+  "description": "Trang bình chọn TAOChoice Awards 2026",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"

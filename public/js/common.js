@@ -77,7 +77,7 @@ function portrait(nominee) {
   }
   return h('div', { class: `portrait portrait-empty tone-${nominee.id % 6}`, 'aria-hidden': 'true' },
     h('span', { class: 'portrait-initials' }, initials(nominee.name)),
-    h('span', { class: 'portrait-mark' }, 'TAOChoice 2025'));
+    h('span', { class: 'portrait-mark' }, 'TAOChoice 2026'));
 }
 
 function formatTime(iso) {
