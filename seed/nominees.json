@@ -1,626 +1,768 @@
 {
-  "source": "Nominees/Đề cử vòng 1 TaoChoice Awards 2025.xlsx",
+  "source": "Nominees/Đề cử vòng 1 TaoChoice Awards 2026.xlsx",
   "categories": [
     {
       "slug": "word-of-the-year",
       "name": "Word of the year",
-      "description": "",
+      "description": "Từ khoá của năm: những chữ được gõ nhiều nhất trong nhóm chat, được nói to nhất ở quán nhậu và được giải thích ít nhất cho người ngoài. Bảy ứng viên, không chữ nào có trong từ điển tiếng Việt, nhưng chữ nào cũng có trong từ điển của chúng ta.",
       "nominees": [
         {
-          "name": "Lọ",
-          "description": ""
-        },
-        {
-          "name": "Xuất",
-          "description": ""
-        },
-        {
-          "name": "Bruh",
-          "description": ""
+          "name": "chan",
+          "description": "Lọt top 10 từ khoá Gen Z tìm kiếm nhiều nhất trên Google Việt Nam năm 2026, “chan” hay “chan đê” mang nghĩa “lao vào đi, chiến đi”, dùng để khích nhau vào kèo, vào trận, vào cả những cuộc cãi nhau. Nguồn gốc vẫn còn tranh cãi, từ chuyện dội nước bồn cầu đến tiếng hét của một streamer. Ở nhóm này, chỉ cần một tin nhắn “chan đê” là kèo nhậu tự động chốt."
         },
         {
           "name": "67",
-          "description": ""
+          "description": "Hai con số không mang nghĩa gì nhưng được hét lên ở mọi nơi. Bắt nguồn từ bài drill “Doot Doot (6 7)” của rapper Skrilla và các video highlight của LaMelo Ball, “6-7” được Dictionary.com chọn là Từ của năm 2025 rồi sống dai sang tận 2026, dù báo Mỹ đã tuyên bố nó lỗi thời. Ở nhóm này, nó chưa bao giờ lỗi thời."
         },
         {
-          "name": "Lỏ",
-          "description": ""
-        },
-        {
-          "name": "36",
-          "description": ""
-        },
-        {
-          "name": "Tung Tung Tung Sahur",
-          "description": ""
-        },
-        {
-          "name": "18",
-          "description": ""
-        },
-        {
-          "name": "Lạy bố",
-          "description": ""
-        },
-        {
-          "name": "ra dại",
-          "description": ""
+          "name": "chú bình",
+          "description": "Cách gọi thân mật (hoặc không thân mật lắm) dành cho streamer Trần Bình, nhân vật chính của trào lưu “Tắt live cho anh Bình tao live”. Từ “anh Bình” trên sóng live đến “chú Bình” trong nhóm chat, cấp bậc đã tăng nhưng độ phiền thì giữ nguyên. Năm nay chính chủ có mặt ở tận ba hạng mục, nếu tính cả nghệ danh “Trình Bần”."
         },
         {
           "name": "gay",
-          "description": ""
+          "description": "Từ khoá được gọi tên nhiều nhất mỗi khi một thằng bạn mặc áo hồng, khen thằng khác đẹp trai, hoặc đơn giản là chưa có người yêu. Không mang ý xúc phạm, chỉ mang ý nghĩa anh em. Ứng viên có tỷ lệ bị gọi tên cao nhất năm, và cũng có tỷ lệ bị chối phăng cao nhất năm."
         },
         {
-          "name": "bà già",
-          "description": ""
+          "name": "lọ",
+          "description": "Một từ ngắn gọn, đa nghĩa và tuyệt đối không nên giải thích trước mặt phụ huynh. Từ một đồ vật vô tri, “lọ” trở thành chủ đề của không biết bao nhiêu câu đùa trong nhóm. Ứng viên quay lại từ mùa trước, phong độ không hề suy giảm."
         },
         {
-          "name": "pịa",
-          "description": ""
+          "name": "sục",
+          "description": "Người anh em cùng trường phái với “lọ”, cùng mức độ không thể giải thích trong bữa cơm gia đình. Một động từ mạnh, giàu hình ảnh, được sử dụng với tần suất mà ban tổ chức xin phép không công bố."
         },
         {
-          "name": "pes",
-          "description": ""
-        },
-        {
-          "name": "hẹ hẹ hẹ",
-          "description": ""
-        },
-        {
-          "name": "wtf",
-          "description": ""
-        },
-        {
-          "name": "A di da phat",
-          "description": ""
-        },
-        {
-          "name": "cơn sặc",
-          "description": ""
-        },
-        {
-          "name": "skibidi",
-          "description": ""
-        },
-        {
-          "name": "HDPE là ngon nuôn",
-          "description": ""
+          "name": "MU",
+          "description": "Không chỉ là tên một câu lạc bộ, “MU” đã trở thành một trạng thái cảm xúc: hy vọng đầu tuần, thất vọng cuối tuần. Năm 2026 bổ sung thêm nghĩa mới: sa thải hai huấn luyện viên trong một năm dương lịch, lần đầu tiên trong 148 năm lịch sử đội bóng."
         }
       ]
     },
     {
       "slug": "bai-hat-cua-nam",
       "name": "Bài hát của năm",
-      "description": "",
+      "description": "Những giai điệu bám riết lấy năm 2026: từ bảng xếp hạng, sân khấu show thực tế đến playlist đi làm mỗi sáng. Có bài khiến cả nước ngân nga, có bài chỉ nhóm này thuộc lời, nhưng đều đủ sức ám ảnh ít nhất một người trong chúng ta.",
       "nominees": [
         {
-          "name": "Mời Em - Wrxdie",
-          "description": ""
+          "name": "Như một người rưng",
+          "description": "Bản remake phong cách drill/jerk của ca khúc \"Như Một Người Dưng\" (Thanh Hưng, 2018), ra mắt ngày 27/10/2026 với cái tên chơi chữ \"người rưng\". Bộ đôi bước ra từ Anh Trai Vượt Ngàn Chông Gai 2026 khiến đoạn điệp khúc gây sốt TikTok với hơn 1 triệu video sử dụng. Khoảng hai tuần sau khi phát hành, MV tiến sát mốc 15 triệu lượt xem và dẫn đầu Top Trending YouTube."
         },
         {
-          "name": "Sớm muộn thì",
-          "description": ""
+          "name": "Hoá ra",
+          "description": "Ca khúc mở màn album ÁNH SÁNG • MÀN ĐÊM, đánh dấu màn trở lại của GREY D sau khoảng hai năm vắng bóng. Phát hành ngày 26/3/2026, do GREY D và NewL sáng tác, “hóa ra…” nhanh chóng lọt vào danh sách những dấu ấn nổi bật nhất quý đầu năm của nhạc Việt."
         },
         {
-          "name": "Trình",
-          "description": ""
+          "name": "Lưu niên",
+          "description": "Một trong những ca khúc của album đầu tay “Tam Thái Tử” mà J97 tung ra ngay khi hết 9 tháng bị cấm biểu diễn. Bản ballad về mất mát và chấp nhận, phát hành cuối tháng 8/2026, mang tâm trạng khớp một cách đáng ngờ với hoàn cảnh của chính người hát."
         },
         {
-          "name": "In love",
-          "description": ""
+          "name": "Nguyễn văn mười",
+          "description": "Track 29 trong album 30 bài H.V.L của MCK, phát hành bất ngờ tối 17/6/2026: một bản rap trầm về mối quan hệ đổ vỡ và sự thờ ơ của chính mình. Nguyễn Văn Mười là ai? Đến nay MCK chưa giải thích, và cả cõi mạng vẫn đang đi tìm."
         },
         {
-          "name": "Cách yêu đúng điệu",
-          "description": ""
+          "name": "Cảm ơn người đã thức cùng tôi",
+          "description": "Ca khúc chủ đề do Phùng Khánh Linh thể hiện trong phim âm nhạc cùng tên của đạo diễn Chung Chí Công. Phim khởi chiếu 27/2/2026 với 14 ca khúc thu live cùng dàn nhạc giao hưởng, đạt 38 tỷ đồng sau 12 ngày và trở thành phim âm nhạc ăn khách nhất lịch sử phòng vé Việt. Bài hát từng giữ vị trí số 1 Apple Music Việt Nam."
         },
         {
-          "name": "Thu Đợi",
-          "description": ""
+          "name": "Secret",
+          "description": "Ca khúc khép lại EP \"Trạm Đến Em\" của liên quân do Quang Hùng MasterD dẫn dắt ở tập 6 Tinh Hà \"Say Hi\", cùng Wren Evans, Cody Nam Võ và CongB. Sau hai bài tình cảm nhẹ nhàng, Secret bất ngờ \"bẻ lái\" thành màn \"quậy đục nước\" trên sân khấu. Quang Hùng MasterD sau đó trở thành quán quân của chương trình."
         },
         {
-          "name": "E là đôn chề",
-          "description": ""
+          "name": "Buổi sáng Khương đình",
+          "description": "Một sáng tác của Dangrangto mang tên phường Khương Đình (Hà Nội). Năm 2026, Dangrangto có album đầu tay “trái tim băng bó” và màn “đụng độ” cùng đêm với MCK, nhưng với dân Hà Nội, thứ đọng lại vẫn là một buổi sáng rất đỗi bình thường ở Khương Đình. Bài hát khiến người nghe muốn dậy sớm, dù chưa ai dậy được."
         },
         {
-          "name": "Hẹn hò nhưng không yêu",
-          "description": ""
+          "name": "Để dành cho em",
+          "description": "Bản ballad hoài niệm của Dangrangto và DONAL, phát hành cuối tháng 2/2026. Một ca khúc nhẹ nhàng giữa năm mà làng rap toàn những màn tung album “đụng độ” nhau, hợp để nghe một mình và nhớ một người."
         },
         {
-          "name": "E là không thể",
-          "description": ""
+          "name": "Xương rồng",
+          "description": "Track mở màn album đầu tay “trái tim băng bó” của Dangrangto (cùng DONAL), ra mắt đúng đêm 17/6/2026 khi MCK cũng tung H.V.L. Giữa trận “đụng độ” của làng hip-hop, “xương rồng” vẫn được dân mạng gọi tên như một điểm sáng: người yêu không phải đoá hồng, mà là cây xương rồng đầy gai."
         },
         {
-          "name": "Thiên ngự nguyên - Guccibi",
-          "description": ""
+          "name": "Supercar",
+          "description": "Đĩa đơn thứ hai trong năm 2026 của Sơn Tùng M-TP, phát hành 3/12, mang màu afro-drill cùng nhà sản xuất người Nigeria Marvey Muzique. MV đặt chiếc xích lô cạnh dàn siêu xe và cốc trà đá vỉa hè, đứng đầu trending âm nhạc YouTube Việt Nam sau một tuần. Khán giả chia hai phe: một phe khen đẳng cấp quốc tế, một phe vẫn đang tìm mối liên hệ giữa xích lô và lời bài hát."
         },
         {
-          "name": "Vỗ tay",
-          "description": ""
+          "name": "Nhức tiềm thức",
+          "description": "Ballad của Hà An Huy, phát hành đầu năm 2026 trong im lặng rồi được hồi sinh khi anh hát solo ở vòng Hội Ngộ của Anh Trai Vượt Ngàn Chông Gai 2026. Bài hát lên trending YouTube sau hai tập phát sóng, còn lối hát “tròn vành rõ chữ” của chủ nhân nhận mưa lời khen. Bằng chứng sống rằng bài hay chỉ cần đúng sân khấu."
         },
         {
-          "name": "Người đầu tiên",
-          "description": ""
+          "name": "Thiên đường với người mình thương",
+          "description": "Sản phẩm của Phương Mỹ Chi kết hợp DTAP (tên chính thức “Thiên Đường Với Người Thương”), phát hành 12/8/2026, hoà pop với âm nhạc Khmer Nam Bộ. Đây là MV tình yêu đầu tiên sau hơn 13 năm đi hát của Phương Mỹ Chi, vượt 50 triệu lượt xem trong chưa đầy bốn tháng và được fan gọi vui là “MV đám cưới”."
+        },
+        {
+          "name": "Người im lặng gặp người hay nói",
+          "description": "Single của HIEUTHUHAI phát hành 9/3/2026, nối tiếp “Nước mắt cá sấu”. Giới phê bình nhận xét dễ nghe nhưng an toàn, còn người hâm mộ dành phần lớn sự chú ý cho các cảnh quay cùng bạn diễn nữ. Một cái tên rất đúng: người im lặng là HIEUTHUHAI, người hay nói là cả cõi mạng."
+        },
+        {
+          "name": "Tìm em",
+          "description": "Bản ballad của Hngle và Bảo Anh, do Lê Hoàng Thanh Hưng (sinh năm 2005) sáng tác. Ca khúc lên số 1 Spotify, Apple Music và cả hai bảng Top 100 của YouTube Việt Nam, vượt mặt MCK, Sơn Tùng lẫn dàn Tinh Hà “Say Hi”, đồng thời đưa Bảo Anh trở lại đỉnh cao. Bài hát mùa hè 2026 mà ai đi karaoke cũng phải “tìm” cho bằng được."
+        },
+        {
+          "name": "Bác Tôi",
+          "description": "Ca khúc Du Thiên và Trung Dũng “kính tặng” Tổng Bí thư, Chủ tịch nước Tô Lâm, ra mắt ngày 28/4/2026 với dòng phụ đề “Người mang tâm nguyện thay đổi non sông thịnh vượng vinh quang”. Riêng chữ “Bác” đã đủ khiến cõi mạng dậy sóng, phần bình luận ngập chữ “nịnh”, ảnh bìa chân dung phải lặng lẽ thay đi, và theo giới phân tích quốc tế, đến cả phía chính thức cũng không mấy thoải mái. Bài hát ca ngợi hiếm hoi khiến chính người được ca ngợi có vẻ… ngại."
+        },
+        {
+          "name": "Catch Catch - YENA",
+          "description": "Ca khúc chủ đề mini album thứ năm “LOVE CATCHER” của YENA, phát hành 11/3/2026, vào thẳng Top 10 Melon rồi leo lên hạng 4, nghệ sĩ solo đầu tiên lọt Top 10 năm 2026. Thử thách vũ đạo trên Douyin vượt 1 tỷ lượt xem, kéo theo loạt giải từ MAMA đến AAA cuối năm. Bắt tai đến mức nghe một lần là bị “catch” luôn, không thoát ra được."
+        },
+        {
+          "name": "Swim - BTS",
+          "description": "Ca khúc chủ đề của album “Arirang” (20/3/2026), màn trở lại đủ 7 thành viên sau gần 4 năm, “Swim” trở thành bản hit số 1 thứ bảy của BTS trên Billboard Hot 100, còn album đứng đầu Billboard 200 hai tuần. Kéo theo concert trở lại ở Gwanghwamun phát trực tiếp trên Netflix và Arirang World Tour, tour lưu diễn thành công nhất năm. Năm 2026, cả thế giới cùng “bơi”, kể cả những người chưa từng biết bơi."
+        },
+        {
+          "name": "Hate That I Made You Love Me - Ariana Grande",
+          "description": "Đĩa đơn mở đường cho album \"Petal\" (phát hành 31/7/2026). Bài hát ra mắt ngay ở vị trí số 1 Billboard Hot 100: bản hit quán quân thứ 10 của Ariana Grande và lần thứ 8 cô debut thẳng ở No.1. Ở Anh, đây cũng là đĩa đơn quán quân thứ 8 của cô."
         }
       ]
     },
     {
-      "slug": "nghe-si-cua-nam",
-      "name": "Nghệ sĩ của năm",
-      "description": "",
+      "slug": "hien-tuong-cua-nam",
+      "name": "Hiện tượng của năm",
+      "description": "Những khoảnh khắc chỉ cần nhắc tên là cả nhóm tự hiểu: câu nói bỗng thành trend, clip vài chục giây bỗng thành văn hoá. Hạng mục dành cho những gì đã chiếm sóng mạng xã hội và chiếm luôn cả sự tập trung làm việc của chúng ta năm 2026.",
       "nominees": [
         {
-          "name": "Justatee",
-          "description": ""
+          "name": "A e sá sà",
+          "description": "Phiên bản phát âm “sáng tạo” của câu hát “Anh em sẵn sàng, đi chơi công viên Lãm Làng”, biến một công viên nhỏ ở Bắc Ninh thành toạ độ hot trên TikTok vào tháng 10/2026. Giai điệu bắt tai, lời cố tình lẫn L và N, đủ để cả nước đồng thanh “a e sá sà” dù chưa ai từng đến Lãm Làng."
         },
         {
-          "name": "Wrxdie",
-          "description": ""
+          "name": "Hồi chiều trời mưa",
+          "description": "Đoạn clip năm 2017 Trường Giang mở đầu bằng “Hồi chiều trời mưa…” rồi bật khóc khi nói về liveshow ở quê nhà, bất ngờ sống lại vào cuối tháng 9/2026. Câu nói nhanh chóng thành lý do vạn năng cho mọi chuyện: đi làm muộn, chốt đơn chậm, trễ deadline. Trời mưa thì có thật, còn lý do thì chưa chắc."
+        },
+        {
+          "name": "Tắt live cho anh Bình tao live",
+          "description": "Câu khiêu chiến kinh điển trong các trận PK livestream TikTok, gắn với streamer Trần Bình và đội quân “NPC” spam bình luận của anh. Luật chơi đơn giản: ai thua phải tắt live, nhường sóng cho anh Bình. Nghe một lần là nhớ cả năm, kể cả khi bạn chưa từng xem phiên live nào."
+        },
+        {
+          "name": "Capybonbon",
+          "description": "“Cậu bé văn vẻ” của mạng xã hội với tôn chỉ “Cuộc sống là một bài văn, hay dở là do bạn viết, hãy nắn nót!”. Idol học sinh chuyên review đời sống học đường theo cách không ai ngờ tới, bao NPC, bao gái, và công khai nhận “booking” bằng gà rán, mỳ, pizza, trà sữa. Có lẽ là KOL duy nhất nhận cát-xê bằng cơm canh."
+        },
+        {
+          "name": "Đừng đóng vai anh",
+          "description": "Từ tên một ca khúc của PHD Music, “Đừng đóng vai anh” trở thành câu cửa miệng trên TikTok để trêu những ai nói nhiều làm ít, thích ra vẻ người hùng. Một lời nhắc nhẹ nhàng mà sâu cay, nên gửi vào nhóm chat mỗi khi có người hứa “để tao lo”."
+        },
+        {
+          "name": "Nội thất thạch thất",
+          "description": "Bài quảng cáo của một tiệm nội thất ở Thạch Thất (Hà Nội) bỗng thành hit TikTok tháng 8/2026 nhờ các bản remix, kéo theo cả một trào lưu nhảy và lan sang tận bình luận bóng đá. Có lẽ đây là chiến dịch quảng cáo nội thất thành công nhất lịch sử, dù không ai nhớ cửa hàng bán gì."
+        },
+        {
+          "name": "Độc tài Mbappe",
+          "description": "Trào lưu ảnh chế, ảnh AI biến Kylian Mbappé thành nhà độc tài, bùng nổ trong mùa giải nhiều sóng gió ở Real Madrid và quanh World Cup 2026. Đồng đội Dembélé còn đặt cho anh biệt danh “Mobut”. Tháng 9/2026 chính Mbappé lên tiếng phản đối các meme này, và tất nhiên, điều đó chỉ khiến chúng lan rộng hơn."
+        },
+        {
+          "name": "Sister Liễu",
+          "description": "Câu thoại “Chị Liễu, chị thắng rồi đấy. Nhưng em chưa bao giờ thua” của Thị Mầu (Kỳ Duyên) nói với chị gái Thị Liễu (Ninh Dương Lan Ngọc) trong Chị Chị Em Em 3. Từ cuối tháng 11/2026, câu nói được lồng vào vô số clip ở văn phòng, trường học và cả giọng tướng Liên Quân. Phim còn gây tranh cãi, nhưng câu thoại thì thắng tuyệt đối."
+        },
+        {
+          "name": "Vòng quanh socola",
+          "description": "Nhạc phim “Mẹ Mìn: Giao kèo với quỷ” do Minh Hằng thể hiện, biến trò đồng dao tuổi thơ thành giai điệu khiến người nghe lạnh gáy. Phim ra rạp ngày 2/12/2026, bài hát kéo theo hàng loạt video biến hình và cover trên TikTok. Từ nay, nghe “vòng quanh” ai cũng phải ngoái lại phía sau."
+        },
+        {
+          "name": "Meme Tel Aviv Impressed",
+          "description": "Tấm ảnh Netanyahu nhìn chằm chằm vô cảm kèm dòng chữ “Tel Aviv Impressed”, biến thể của meme “Ohio Impressed”, lan khắp phần bình luận TikTok từ đầu năm 2026. Cách dùng đơn giản: thả vào bất kỳ bài đăng nào trông như “được Israel duyệt”, như một con dấu chứng nhận đầy mỉa mai, kéo theo cả loạt hậu duệ kiểu “Budapest Impressed”. Một ánh mắt, nghìn lời bình luận."
+        }
+      ]
+    },
+    {
+      "slug": "artist-of-the-year",
+      "name": "Artist of the year",
+      "description": "Nghệ sĩ để lại dấu ấn đậm nhất năm 2026, bằng âm nhạc, bằng sân khấu, hoặc bằng việc xuất hiện trên bảng tin nhiều đến mức không thể làm ngơ.",
+      "nominees": [
+        {
+          "name": "Lê Bảo",
+          "description": "Từ “hot boy ảnh thẻ” thời cấp ba ở Nam Định đến TikToker triệu follow, Lê Bảo (sinh năm 2001) là một nửa của bộ đôi hài Lê Bảo – Nam Per và đồng sáng lập kênh bản tin nhái KBNB cùng Bách Khỉ. Tháng 8/2026, clip của anh lên hẳn VTV1, dù là trong phóng sự cảnh báo thông tin sai lệch. Nghệ sĩ duy nhất trong hạng mục được đài quốc gia điểm danh tận tên."
+        },
+        {
+          "name": "Nam Per",
+          "description": "Nguyễn Hoài Nam (sinh năm 1999), TikTok @nam.perdz với hơn một triệu người theo dõi, nổi tiếng nhờ những tiểu phẩm đời thường và các video có sự tham gia của chính mẹ mình. Từng vào vai công tử vung tiền trong MV “Dừng lại đây thôi” hàng chục triệu view, và là “cặp bài trùng” lâu năm của Lê Bảo. Nghệ sĩ có fan cứng nhất nhà: mẹ anh."
+        },
+        {
+          "name": "Soobin",
+          "description": "Năm thứ hai liên tiếp lập hat-trick tại Giải Cống hiến: Nam ca sĩ của năm, MV của năm (\"Mục Hạ Vô Nhân\") và Chương trình của năm (SOOBIN Live Concert: All-Rounder). Ba đêm concert All-Rounder ở Hà Nội và TP.HCM thu hút hơn 40.000 khán giả, sau đó được dựng thành phim chiếu rạp từ ngày 10/9."
+        },
+        {
+          "name": "Hà An Huy",
+          "description": "Sinh năm 2002, con trai NSƯT chèo Minh Phương và cháu của NSND Thuý Mơ, Hà An Huy là một trong những gương mặt được nhắc tên nhiều nhất Anh Trai Vượt Ngàn Chông Gai 2026 nhờ lối hát “tròn vành rõ chữ”. Anh hồi sinh “Nhức tiềm thức”, gây sốt với “Như một người rưng” cùng OSAD và khép lại chương trình trong Gia tộc Anh tài toàn năng."
+        },
+        {
+          "name": "Thơm",
+          "description": "Thơm (Da LAB) bước vào Anh Trai Vượt Ngàn Chông Gai 2026 với hình ảnh “ông chú” và bước ra với danh xưng “soái ca trung niên”. Lượng theo dõi Instagram tăng hơn ba lần, anh là Anh Tài được thảo luận nhiều thứ hai chương trình và có mặt trong Gia tộc Anh tài toàn năng. Kênh broadcast của anh tên “Người Già Ham Ngủ”, nhưng năm 2026 thì anh không ngủ chút nào."
         },
         {
           "name": "Hieuthuhai",
-          "description": ""
+          "description": "Một năm bận rộn của HIEUTHUHAI: single “Người im lặng gặp người hay nói” tháng 3, album thứ hai “Mắt Nhắm Mắt Mở” tháng 4 với nhiều tuần liền đứng đầu Apple Music Việt Nam. Đi kèm là tranh luận “1 sao an ủi” từ Dế Choắt và không ít tin đồn tình cảm. Khen hay chê, HIEUTHUHAI vẫn không rời bảng tin."
         },
         {
-          "name": "Robber",
-          "description": ""
+          "name": "Wren Evans",
+          "description": "Mở màn năm 2026 bằng album NỔ (5/1), Wren Evans đạt hạng 6 Spotify Top Global Album Debuts, thứ hạng cao nhất từng có của một album V-pop, cùng loạt vị trí số 1 trong nước. Album chưa sinh ra bản viral như thời LOI CHOI, nhưng một cú nổ trên bảng xếp hạng toàn cầu là đủ để anh có mặt ở đây."
+        },
+        {
+          "name": "Phùng Khánh Linh",
+          "description": "Năm 2026 của Phùng Khánh Linh có hai dấu mốc: ca khúc chủ đề “Cảm ơn người đã thức cùng tôi” của bộ phim âm nhạc ăn khách nhất lịch sử phòng vé Việt, và concert riêng “Giữa một vạn tour” (21-22/3) cháy vé trong 10 phút. 25 ca khúc, không khách mời, chỉ một giọng hát và một sân khấu lấy cảm hứng từ Hồ Thiên Nga."
         },
         {
           "name": "J97",
-          "description": ""
+          "description": "Một năm trọn vẹn cảm xúc: chín tháng bị cấm biểu diễn trên toàn quốc, rồi trở lại bằng album đầu tay “Tam Thái Tử” với 11 ca khúc tung liên tiếp từ cuối tháng 8. Bảng xếp hạng nhanh chóng bị càn quét, giới phê bình thì chê thiếu chiều sâu. Đom Đóm vẫn sáng, và J97 vẫn là cái tên không thể thiếu trong mọi cuộc bình chọn."
         },
         {
           "name": "Cortis",
-          "description": ""
+          "description": "Nhóm nhạc nam của Big Hit Music, ra mắt tháng 8/2025, giành giải Tân binh tại MAMA 2025 và AAA 2025. Mini album thứ hai \"GREENGREEN\" debut hạng 3 Billboard 200, thứ hạng cao nhất của một nhóm nam K-pop ra mắt trong 5 năm gần đây, và bán hơn 3 triệu bản. Chưa đầy một năm sau debut, nhóm đã ẵm Daesang tại KM Chart Awards và Melon Music Awards 2026."
         },
         {
-          "name": "Bình Gold",
-          "description": ""
+          "name": "Karina",
+          "description": "Karina (aespa) có một năm 2026 kín lịch: ca khúc solo “16 Bit” do chính cô góp lời, màn ra mắt Met Gala cùng Prada, loạt hợp đồng quảng cáo từ K Car đến Converse và vị trí trong Forbes Korea Power Celebrity. Có mặt ở cả hạng mục âm nhạc lẫn nhan sắc, Karina là đề cử “hai trong một” hiếm hoi của năm."
         },
         {
-          "name": "Phương Ly",
-          "description": ""
+          "name": "Bích Phương",
+          "description": "Cố vấn thường trực của Ca Sĩ Mặt Nạ 2026, giọng ca trong bài chủ đề “Vẫn Ở Đây” của Liên Quân 10 Fest, và là cô dâu tương lai được cả showbiz chúc mừng: tháng 12/2026, Tăng Duy Tân cầu hôn cô ở độ cao hơn 4.400 m tại Tây Tạng. Một năm “chốt đơn” thành công rực rỡ."
         },
         {
-          "name": "Viruss",
-          "description": ""
-        },
-        {
-          "name": "Xuanpac",
-          "description": ""
-        },
-        {
-          "name": "Phúc Du",
-          "description": ""
-        },
-        {
-          "name": "Buitruonglinh",
-          "description": ""
+          "name": "BTS",
+          "description": "Năm trở lại đủ đội hình: album “Arirang” (20/3) đứng đầu Billboard 200 hai tuần, “Swim” thành bản hit số 1 thứ bảy tại Mỹ, Arirang World Tour được xem là tour lưu diễn thành công nhất năm, cộng thêm màn trình diễn “Dynamite” ở giờ nghỉ chung kết World Cup 2026. Lịch diễn ở Việt Nam thì vẫn chưa có, ARMY xin phép chờ tiếp."
         }
       ]
     },
     {
-      "slug": "anime-cua-nam",
-      "name": "Anime của năm",
-      "description": "",
+      "slug": "thanh-tuu-tron-doi",
+      "name": "Thành tựu trọn đời",
+      "description": "Vinh danh những tượng đài đã dành cả cuộc đời cho một sự nghiệp, và đã khiến chúng ta, ít nhất một lần, phải đứng dậy vỗ tay.",
       "nominees": [
         {
-          "name": "Thanh Gươm Diệt Quỷ: Vô Hạn Thành",
-          "description": ""
+          "name": "Hậu Hoàng",
+          "description": "“Nữ hoàng nhạc chế” của YouTube Việt với hơn 8 triệu người đăng ký và gần 4 tỷ lượt xem, người đứng sau “Lùn thì sao”, “Chị em cây khế”, “Những chị đại học đường”, từng góp mặt ở Sao nhập ngũ, Chị đẹp đạp gió và Running Man. Cuối tháng 11/2026, cô công khai mắc ung thư máu và vẫn lạc quan đến những ngày cuối; sáng 18/12/2026, gia đình báo tin cô qua đời ở tuổi 31. Những video cô để lại vẫn tiếp tục mang tiếng cười và động lực sống cho hàng triệu người. Giải Thành tựu trọn đời năm nay xin được gửi tới cô như một lời tưởng nhớ."
         },
         {
-          "name": "Thám tử đã chết",
-          "description": ""
+          "name": "Sir Patrick Stewart",
+          "description": "Thuyền trưởng Picard, Giáo sư X và một trong những diễn viên kịch Shakespeare lừng danh nhất thế hệ. Ông qua đời ngày 28/10/2026 ở tuổi 86, sau khi kịp góp mặt trong Avengers: Doomsday và từng nói sẽ không bao giờ nghỉ diễn. Ông đã giữ đúng lời hứa."
         },
         {
-          "name": "My Dress-Up Darling S2",
-          "description": ""
-        },
-        {
-          "name": "Dandadan S2",
-          "description": ""
-        },
-        {
-          "name": "Grand Blue S2",
-          "description": ""
-        },
-        {
-          "name": "Kaoru Hana wa Rin to Saku",
-          "description": ""
-        },
-        {
-          "name": "Gachiakuta",
-          "description": ""
-        },
-        {
-          "name": "Blue Lock",
-          "description": ""
-        }
-      ]
-    },
-    {
-      "slug": "dai-su-truyen-cam-hung",
-      "name": "Đại sứ truyền cảm hứng",
-      "description": "",
-      "nominees": [
-        {
-          "name": "Anh Thà",
-          "description": ""
-        },
-        {
-          "name": "Độ Mixi (cao bằng bộ PC)",
-          "description": ""
-        },
-        {
-          "name": "Tú Sena",
-          "description": ""
-        },
-        {
-          "name": "Yo Bae",
-          "description": ""
-        },
-        {
-          "name": "Người Thanh Hoá",
-          "description": ""
-        },
-        {
-          "name": "Anh Bưởi",
-          "description": ""
-        },
-        {
-          "name": "Võ Tú Dương và điều đặc biệt của anh ý",
-          "description": ""
-        },
-        {
-          "name": "Trình Hà Lân",
-          "description": ""
-        },
-        {
-          "name": "Lệ Tổ",
-          "description": ""
-        },
-        {
-          "name": "Quang Linh Vlogs",
-          "description": ""
-        },
-        {
-          "name": "Tô Lâm",
-          "description": ""
-        },
-        {
-          "name": "Kim Sang Sik",
-          "description": ""
-        },
-        {
-          "name": "Tự truyền",
-          "description": ""
-        }
-      ]
-    },
-    {
-      "slug": "thanh-tuu-cua-nam",
-      "name": "Thành tựu của năm",
-      "description": "",
-      "nominees": [
-        {
-          "name": "Chicung bị đá",
-          "description": ""
-        },
-        {
-          "name": "Mson tốt nghiệp CPA 3.19",
-          "description": ""
-        },
-        {
-          "name": "Chuỗi 2 năm què của Hoà Đình",
-          "description": ""
-        },
-        {
-          "name": "Chen chưa quên nyc",
-          "description": ""
-        },
-        {
-          "name": "Hoàng Diệu Linh chuyển nhượng sang giải Hà Lan (Eredivisie)",
-          "description": ""
-        },
-        {
-          "name": "Vũ Phan quay lại máng trường Kim Liên",
-          "description": ""
-        },
-        {
-          "name": "Duy đầu quân cho Samsung",
-          "description": ""
-        },
-        {
-          "name": "Hoà Đình nổ hũ nửa tỏi",
-          "description": ""
-        },
-        {
-          "name": "Chicung tham quan đảo khỉ Cần Giờ cùng Anh Phan và LowG",
-          "description": ""
-        },
-        {
-          "name": "Mson 2 tháng k đi chơi với bạn bè (có thể là nhiều hơn)",
-          "description": ""
-        },
-        {
-          "name": "Anh trai Đại Minh đạt Best Presentation Award",
-          "description": ""
-        },
-        {
-          "name": "Duy chào đón mẹ về từ Ninh Bình",
-          "description": ""
-        },
-        {
-          "name": "Thực tập Kim Liên",
-          "description": ""
-        }
-      ]
-    },
-    {
-      "slug": "top-1-spammer-lo",
-      "name": "Top 1 spammer lỏ",
-      "description": "",
-      "nominees": [
-        {
-          "name": "MSon",
-          "description": ""
-        },
-        {
-          "name": "Chen",
-          "description": ""
-        },
-        {
-          "name": "Chicung",
-          "description": ""
-        },
-        {
-          "name": "Hoà Đình",
-          "description": ""
-        },
-        {
-          "name": "Duy",
-          "description": ""
-        }
-      ]
-    },
-    {
-      "slug": "phim-cua-nam",
-      "name": "Phim của năm",
-      "description": "",
-      "nominees": [
-        {
-          "name": "Cô hầu gái",
-          "description": ""
-        },
-        {
-          "name": "Squirt Games",
-          "description": ""
-        },
-        {
-          "name": "Phim Bỉ",
-          "description": ""
-        },
-        {
-          "name": "Bộ tứ báo thủ",
-          "description": ""
-        },
-        {
-          "name": "Đội trưởng Mĩ Đen",
-          "description": ""
-        },
-        {
-          "name": "Minecraft",
-          "description": ""
-        },
-        {
-          "name": "Phim sếch xem ở QB (Midsommar)",
-          "description": ""
-        },
-        {
-          "name": "Stranger Things",
-          "description": ""
-        },
-        {
-          "name": "Zootopia 2",
-          "description": ""
-        }
-      ]
-    },
-    {
-      "slug": "doi-tuyen-cua-nam",
-      "name": "Đội tuyển của năm",
-      "description": "",
-      "nominees": [
-        {
-          "name": "MU",
-          "description": ""
-        },
-        {
-          "name": "Chelsea",
-          "description": ""
-        },
-        {
-          "name": "U22/ĐTQG Việt Nam",
-          "description": ""
-        },
-        {
-          "name": "T1",
-          "description": ""
-        },
-        {
-          "name": "SGP",
-          "description": ""
-        },
-        {
-          "name": "FPTxFL",
-          "description": ""
-        },
-        {
-          "name": "PUBG VN National Team",
-          "description": ""
-        }
-      ]
-    },
-    {
-      "slug": "mon-an-cua-nam",
-      "name": "Món ăn của năm",
-      "description": "",
-      "nominees": [
-        {
-          "name": "Pịa",
-          "description": ""
-        },
-        {
-          "name": "Bia (Beer)",
-          "description": ""
-        },
-        {
-          "name": "Lẩu bắp bò thầy Vương bao",
-          "description": ""
-        },
-        {
-          "name": "Bánh kem tặng thầy Vương",
-          "description": ""
-        },
-        {
-          "name": "Cứt anh em (Chicken Bros)",
-          "description": ""
-        },
-        {
-          "name": "Kẹo rau Kera",
-          "description": ""
-        },
-        {
-          "name": "Sydney Sweeney",
-          "description": ""
-        },
-        {
-          "name": "Rau má",
-          "description": ""
-        },
-        {
-          "name": "Nem chua",
-          "description": ""
-        },
-        {
-          "name": "Bánh đúc thầy Vương",
-          "description": ""
-        }
-      ]
-    },
-    {
-      "slug": "the-thao-cua-nam",
-      "name": "Thể thao của năm",
-      "description": "",
-      "nominees": [
-        {
-          "name": "Cầu lông",
-          "description": ""
-        },
-        {
-          "name": "Bida",
-          "description": ""
-        },
-        {
-          "name": "PES/Bóng đá",
-          "description": ""
-        },
-        {
-          "name": "Bơi lội",
-          "description": ""
-        },
-        {
-          "name": "Chạy bộ (Đi bộ)",
-          "description": ""
-        },
-        {
-          "name": "Đạp xe",
-          "description": ""
-        },
-        {
-          "name": "Gym",
-          "description": ""
+          "name": "Warren Buffet",
+          "description": "Ngày 1/1/2026, ở tuổi 95, Warren Buffett chính thức rời ghế CEO Berkshire Hathaway, và đến tháng 9 thôi luôn chức Chủ tịch ông giữ từ năm 1970. Hơn nửa thế kỷ đầu tư giá trị, uống Coca-Cola mỗi ngày và kế hoạch trao gần hết tài sản cho các quỹ từ thiện. Một thành tựu trọn đời theo đúng nghĩa đen."
         }
       ]
     },
     {
       "slug": "show-of-the-year",
       "name": "Show of the year",
-      "description": "",
+      "description": "Chương trình được chờ đợi, bàn tán và cày lại nhiều nhất năm: từ show thực tế triệu view, sân khấu lớn đến những 'chương trình' mà chỉ người trong cuộc mới hiểu vì sao lại có mặt ở đây.",
       "nominees": [
         {
-          "name": "Chuyển động 24h",
-          "description": ""
+          "name": "KBNB",
+          "description": "Kênh bản tin nhái “KBNB 18h30” của Bách Khỉ và Lê Bảo, với phông trường quay, bàn dẫn và bản đồ thời tiết y như thật, nổi tiếng với tiết mục “Dự báo thời tiết hôm qua”. Tháng 8/2026, KBNB được lên sóng VTV1 thật, trong vai ví dụ minh hoạ cho tình trạng nhiễu loạn thông tin. Bản tin nhái duy nhất được bản tin thật đưa tin."
         },
         {
-          "name": "EXSH",
-          "description": ""
+          "name": "ATVNCG 2026",
+          "description": "Anh Trai Vượt Ngàn Chông Gai 2026 lên sóng từ cuối tháng 6 với 34 Anh Tài “niên khoá 26”, từ Jun Phạm, Duy Khánh, BB Trần đến Hoàng Dũng, Thái VG. Chương trình khép lại ngày 10/10 với một kết quả “chưa từng có tiền lệ”, để lại cho khán giả Hà An Huy, Thơm và cả một mùa hè xem show mỗi tối thứ Bảy."
         },
         {
-          "name": "ATSH mùa 2",
-          "description": ""
+          "name": "THSH",
+          "description": "Tinh Hà “Say Hi”, mảnh ghép mới của vũ trụ Say Hi, lên sóng từ 4/7/2026 và nhanh chóng thành chủ đề bàn tán khắp mạng xã hội. Chuỗi concert tại TP.HCM và Hà Nội cháy vé, dù gói xem sớm trên VieON khiến fan than “bào” hơi mạnh. Nơi sinh ra “Secret”, “chờ chút....” và nhà vô địch Quang Hùng MasterD."
         },
         {
-          "name": "Gia đình Haha bắt đầu nha",
-          "description": ""
+          "name": "The Masked Singer",
+          "description": "Ca Sĩ Mặt Nạ trở lại sau ba năm vắng bóng, lên sóng từ 3/10/2026 với dàn cố vấn Trấn Thành, Bích Phương, Phương Mỹ Chi, Đức Phúc. Khán giả lại được đoán già đoán non sau lớp linh vật, từ Rabibuum (hoá ra là Ngọc Sơn) đến Mimibu (LyHan). Show duy nhất mà càng không thấy mặt ca sĩ, khán giả càng muốn xem."
         },
         {
-          "name": "Seagames 33",
-          "description": ""
+          "name": "BBC News Tiếng Việt",
+          "description": "Năm 2026, khi không ít kênh chọn đưa tin an toàn, BBC News Tiếng Việt vẫn đều đặn mang đến những thông tin thẳng thắn, không né tránh về những vấn đề cấp thiết của Việt Nam. Một chương trình không MC, không sân khấu, không bình chọn qua tin nhắn, nhưng có thứ mà ít show nào có được: tinh thần nói sự thật."
         },
         {
-          "name": "Tân binh toàn năng",
-          "description": ""
+          "name": "Phòng trà An Liễng",
+          "description": "Phòng trà livestream ngay tại nhà Độ Mixi ở 120 Yên Lãng, đọc theo kiểu meme thành “An Liễng”. Chủ nhà ôm đàn, ca sĩ và rapper lần lượt ghé hát, thậm chí “leak” cả những bài chưa phát hành, các số được đánh thứ tự đàng hoàng trên kênh MixiGaming. Không bán vé, không có ghế, nhưng chưa đêm nào vắng khách. Sân khấu ấm cúng nhất năm 2026, tính cả những lần chủ quán hát lạc tông."
         },
         {
-          "name": "Running Man",
-          "description": ""
+          "name": "Chuỗi concert quốc gia",
+          "description": "Chuỗi “Concert quốc gia: Tổ quốc trong tim” do Báo Nhân Dân tổ chức: mùa đầu tháng 8/2025 tại Mỹ Đình với hơn 50.000 khán giả, mùa thứ hai ngày 23/8/2026 tại TP.HCM nhận hơn 5,7 triệu lượt đăng ký và hết vé miễn phí trong chưa đầy 90 giây. Hàng chục nghìn người đứng dưới mưa cùng hát vang, bằng chứng rằng “fandom yêu nước” là fandom đông nhất Việt Nam."
+        }
+      ]
+    },
+    {
+      "slug": "rising-star-of-the-year",
+      "name": "Rising star of the year",
+      "description": "Những cái tên bứt lên mạnh mẽ nhất năm 2026. Năm ngoái có thể bạn chưa biết họ là ai, năm nay thì muốn tránh cũng khó.",
+      "nominees": [
+        {
+          "name": "Diogo Dalot",
+          "description": "Hậu vệ phải người Bồ Đào Nha, đã khoác áo Manchester United khoảng tám năm và vẫn đang “triển vọng”. Mùa 2025/26 anh đá 34 trận Premier League, được khen thăng hoa dưới thời Michael Carrick và góp mặt cùng tuyển Bồ Đào Nha tại World Cup 2026. Ngôi sao đang lên chậm mà chắc nhất lịch sử giải thưởng."
         },
         {
-          "name": "Single's inferno",
-          "description": ""
+          "name": "Uprize",
+          "description": "Nhóm nhạc nam 7 thành viên bước ra từ “Tân Binh Toàn Năng”, ra mắt ngày 25/6/2026. Chỉ khoảng 170 ngày sau debut, Uprize đã có album THĂNG bán hơn 10.000 bản, EP “So What” và concert riêng “Hiện Diện” cháy vé tại Hà Nội. Tốc độ “thăng” đúng như tên album."
         },
         {
-          "name": "Chị đẹp đạp gió",
-          "description": ""
+          "name": "Hepi Hepi",
+          "description": "Nhóm nhạc nữ thần tượng HEPIHEPI (HOJO Studio), ra mắt cuối năm 2025 với “Em Trong Mắt Anh”. Năm 2026 nhóm ra liên tục “Sao Anh Ngây Ngô Thế?”, “Nghe Thấy” và đặc biệt là “Tiếng Con Tim (Echo)”, ca khúc mừng sinh nhật 10 tuổi của Liên Quân Mobile. Cái tên vui vẻ đến mức ban tổ chức không nỡ không đề cử."
+        },
+        {
+          "name": "Anh Bằng",
+          "description": "Rapper 24k.Right, á quân Rap Việt 2023, năm 2026 chuyển hẳn sang làm streamer với alter ego “Bằng Cổ Tay”. Ca khúc “Anh Tên Là” cùng NHI$M và ANN NGUYỄN vượt 1 tỷ lượt xem trên TikTok, kéo cả Tiểu Vy, Phương Mỹ Chi, Erik nhảy theo câu hook “Anh tên là Bằng, va chạm với anh là nằm”. Đá sân sang livestream mà vẫn ghi bàn."
+        },
+        {
+          "name": "CongB",
+          "description": "Từ chàng trai tự nhận “trắng tay” ở Anh Trai “Say Hi” 2025, CongB chính thức debut tháng 1/2026 với EP “CONGBDAY”, mang về cúp Cống Hiến và tiếp tục toả sáng ở Tinh Hà “Say Hi”. Dự án nghệ thuật CongB812 đã lên lịch kéo dài sang 2027. Ngôi sao hy vọng năm ngoái, ngôi sao thật sự năm nay."
+        },
+        {
+          "name": "Trình Bần",
+          "description": "Trần Văn Bình, aka Trần Bình, aka “Trình Bần”, streamer Liên Quân quê Ba Vì, cha đẻ câu nói bất hủ “Tắt live cho anh Bình tao live” và chỉ huy đội quân “NPC” spam bình luận khắp mọi phiên live. Năm 2026 anh có mặt ở ba hạng mục TAOChoice, nhiều hơn cả số trận thắng mà người xem nhớ được. Trình thì có thể bần, nhưng độ phủ sóng thì không."
+        },
+        {
+          "name": "Lê Lưu Ly",
+          "description": "Cựu sinh viên truyền thông đa phương tiện Đại học Phương Đông, Lê Lưu Ly bước thẳng từ giảng đường lên khung giờ vàng VTV3 với vai diễn trong “Mùa hè năm ấy”. Một gương mặt mới mà báo chí đã kịp gọi tên, và khán giả đã kịp nhớ mặt."
+        },
+        {
+          "name": "Du Thiên",
+          "description": "Đi hát từ khoảng năm 2011, năm 2026 Du Thiên bất ngờ “đang lên” với dòng nhạc chính luận: “Bác Tôi” kính tặng Tổng Bí thư Tô Lâm gây bão tháng 4, rồi MV “Đảng vì nhân dân” tháng 7, nơi anh tự đóng vai người lính trẻ, cán mốc hàng chục triệu lượt xem chỉ sau vài ngày. Sau 15 năm, cuối cùng anh cũng tìm ra công thức viral: hát cho đúng người nghe."
+        },
+        {
+          "name": "ILLIT",
+          "description": "Nhóm nữ nhà HYBE có năm 2026 bội thu: EP “BREAK EVEN” bán hơn 440.000 bản tuần đầu và debut hạng 6 Billboard 200, lần đầu lọt Top 10, cùng sáu cúp âm nhạc cho “I Will Arrest You”. Cuối năm, nhóm còn có mặt ở Kōhaku của NHK. Một năm “bắt giữ” trọn vẹn bảng xếp hạng, chưa kể Wonhee còn được đề cử riêng ở Visual of the Year."
+        },
+        {
+          "name": "Cortis",
+          "description": "Ra mắt tháng 8/2025, chưa đầy một năm sau CORTIS đã có EP “GREENGREEN” bán hơn 2,3 triệu bản tuần đầu, debut hạng 3 Billboard 200, rồi gom liền bốn giải Daesang, trong đó có Bài hát của năm tại MAMA 2026. Đề cử cả Artist of the year lẫn Rising star, vì ban tổ chức chưa biết xếp nhóm vào đâu: “đang lên” mà đã lên tới đỉnh."
+        }
+      ]
+    },
+    {
+      "slug": "album-cua-nam",
+      "name": "Album của năm",
+      "description": "Dự án âm nhạc trọn vẹn nhất năm: không chỉ một bản hit, mà là cả một câu chuyện được kể từ track đầu đến track cuối.",
+      "nominees": [
+        {
+          "name": "HVL",
+          "description": "Album 30 bài của MCK, tung bất ngờ tối 17/6/2026, gần ba năm sau “99%”. Trước đó, một phiên bản cũ bị rò rỉ, MCK tuyên bố huỷ rồi làm lại, kèm trailer 360° quay bằng 8 chiếc iPhone đồng bộ. Ra mắt cùng đêm với album đầu tay của Dangrangto, H.V.L mở ra đêm “đụng độ” đáng nhớ nhất của hip-hop Việt năm nay."
+        },
+        {
+          "name": "Ánh sáng màn đêm",
+          "description": "Album đầu tay của GREY D, chia làm hai nửa: Side A “Ánh Sáng” ra mắt 26/3/2026 với “hóa ra…” sau khoảng hai năm vắng bóng, Side B “Màn Đêm” mở màn bằng “toidaidot”. Concept bánh xe Tarot, bốn cảm xúc ứng với bốn nguyên tố, cùng một concert riêng mang tên album. Hoàng tử nhạc số chính thức có “đứa con” trọn vẹn đầu tiên."
+        },
+        {
+          "name": "Triệu - Astra",
+          "description": "Dự án album ba giai đoạn “Triệu” của VSTRA (cùng Tyronee và TGSN). Phase 1 gồm 16 bài, ra cuối năm 2025 và leo lên hạng 2 Apple Music Việt Nam đầu năm 2026; Phase 2 ra mắt trong năm, còn Phase 3 vẫn là ẩn số. Một album phát hành theo kiểu trả góp, nhưng chưa thấy ai phàn nàn."
+        },
+        {
+          "name": "Tam Thái Tử - J97",
+          "description": "Album đầu tay của Jack (J97), thai nghén trong 9 tháng bị cấm biểu diễn và tung ra ngay khi lệnh cấm kết thúc: 11 ca khúc ra liên tiếp từ cuối tháng 8 đến đầu tháng 9/2026, trong đó có “Lưu Niên”, “Hoa Trong Đá”, “Người Dưng”. Bảng xếp hạng gật gù, giới phê bình lắc đầu. Tam Thái Tử đã trở về, còn bão thì chưa tan."
+        },
+        {
+          "name": "Mắt nhắm mắt mở - Hieuthuhai",
+          "description": "Album phòng thu thứ hai của HIEUTHUHAI, phát hành 22/4/2026: 12 ca khúc chia hai nửa, “mắt nhắm” nhẹ nhàng và “mắt mở” đậm chất trap. Album giữ vị trí số 1 Apple Music Việt Nam nhiều tuần và gây tranh luận lớn khi Dế Choắt chấm “1 sao an ủi” trên livestream. Nghe bằng mắt nhắm hay mắt mở thì tuỳ, nhưng không ai bỏ qua."
+        },
+        {
+          "name": "Nổ - Wren",
+          "description": "Album thứ hai của Wren Evans, ra mắt 20h ngày 5/1/2026 cùng producer itsnk. NỔ đạt hạng 6 Spotify Top Global Album Debuts, cao nhất từng có của V-pop, cùng loạt vị trí số 1 trong nước. Phát hành từ đầu năm, nổ từ đầu năm, và tiếng vang còn kéo đến tận mùa bình chọn."
+        },
+        {
+          "name": "Thăng - Uprize",
+          "description": "Album đầu tay của nhóm nhạc nam 7 thành viên UPRIZE, gồm 8 ca khúc có sự tham gia sáng tác, hoà âm của trưởng nhóm Bex và thành viên PN. THĂNG vượt mốc 10.000 bản vật lý, đứng đầu iTunes Việt Nam và được fan RIZER phủ biển LED khắp ba miền. Một màn debut đúng tinh thần “thăng”, không có chữ “trầm”."
+        }
+      ]
+    },
+    {
+      "slug": "dai-su-truyen-cam-hung",
+      "name": "Đại sứ truyền cảm hứng",
+      "description": "Những người đã truyền cảm hứng cho chúng ta trong năm 2026. Không phải cảm hứng nào cũng nên làm theo, nhưng cảm hứng nào cũng đáng được ghi nhận.",
+      "nominees": [
+        {
+          "name": "Tô Lâm",
+          "description": "Đề cử với lý do: truyền cảm hứng phổng đạn. Năm 2026, ông kiêm nhiệm cả Tổng Bí thư lẫn Chủ tịch nước, và theo ghi nhận của ban tổ chức, đã góp phần khiến không ít người dân bỗng nhiên “woke”: đọc tin kỹ hơn, bàn chuyện thời sự nhiều hơn và đặt nhiều câu hỏi hơn. Cảm hứng mạnh đến mức ban tổ chức xin giữ nguyên tên gọi."
+        },
+        {
+          "name": "Đan Thy",
+          "description": "Đề cử với lý do: truyền cảm hứng uống nước lọc. TikToker hơn 11 triệu người theo dõi, tháng 5/2026 Đan Thy công khai mắc ung thư máu ở tuổi 23 và kể về ba năm gần như chỉ uống trà sữa, thức đến sáng. Cô chọn chia sẻ để nhắc mọi người chăm sóc sức khoẻ, và đã khiến không ít người lặng lẽ rót thêm một cốc nước lọc. TAOChoice chúc cô sớm khoẻ."
+        },
+        {
+          "name": "MU",
+          "description": "Đề cử với lý do: rèn luyện sự chung thuỷ, nơ-ron thần kinh chịu đựng và khả năng tìm niềm vui ở những điều nhỏ nhất. Năm 2026, Manchester United sa thải Amorim, giành vé Champions League dưới thời Carrick, rồi có khởi đầu Premier League tệ nhất lịch sử và sa thải luôn Carrick vào tháng 11. Không đội bóng nào dạy bài học kiên nhẫn tốt hơn."
+        },
+        {
+          "name": "ThapcamTV",
+          "description": "Trang xem bóng đá lậu quen thuộc của hàng triệu người hâm mộ, truyền cảm hứng mở nhiều tab và học thuộc tên miền mới mỗi tuần. Năm 2026, hệ thống Xôi Lạc mà Thập Cẩm bị cho là có liên quan bị triệt phá, nhưng các bản sao vẫn liên tục “thoát xác”. Một biểu tượng của tinh thần bất khuất, xét trên phương diện kỹ thuật."
+        },
+        {
+          "name": "Bình Gold",
+          "description": "Đề cử với lý do: hình mẫu nghệ sĩ gai góc nhưng vô cùng táo bạo, cương trực và sống rất tình cảm. Cha đẻ “Bật chế độ bay lên” mùa hè 2025 bị cáo buộc chiếm chiếc taxi của người khác để đi Quảng Ninh thăm bạn, xét nghiệm dương tính với cả cần sa lẫn ketamine, rồi bị khởi tố. Đang bị tạm giam, anh vẫn kịp ra MV “Con Muốn Được Trở Về Nhà”. Táo bạo, cương trực, và nhớ nhà da diết."
+        },
+        {
+          "name": "Tuấn Hưng",
+          "description": "Đề cử với lý do: truyền cảm hứng du lịch nước ngoài. Tháng 8/2026, Tuấn Hưng đưa vợ và ba con sang Mỹ sinh sống để các con học tập, rồi đi hát ở xứ người và phải lên tiếng trước những lời chế giễu. Một chuyến “du lịch” dài hạn khiến không ít người nhìn theo ngưỡng mộ."
+        },
+        {
+          "name": "Đình Bắc",
+          "description": "Nguyễn Đình Bắc có một năm 2026 rực rỡ: vua phá lưới U23 châu Á, cầu thủ hay nhất và đồng vua phá lưới ASEAN Cup, 10 bàn cho đội tuyển quốc gia, nhiều nhất trong năm. Chấn thương đầu gối tháng 11 khiến anh nghỉ hết năm, nhưng tên anh vẫn nằm trong danh sách đề cử Quả bóng vàng 2026. Cảm hứng ra sân, cảm hứng ghi bàn, cảm hứng để cả nước tin vào thế hệ mới."
+        },
+        {
+          "name": "Hải Linh",
+          "description": "Đề cử với lý do: truyền cảm hứng lấy chồng giàu. Năm 2026, ở tuổi 23, Hải Linh lên xe hoa cùng một người chồng có điều kiện, trở thành tấm gương sáng cho bạn bè cùng lớp vẫn đang loay hoay với lương tháng và tiền trọ. Bài học rút ra: học hành là một con đường, nhưng không phải con đường duy nhất."
+        },
+        {
+          "name": "Xe Nhà Lá Cành",
+          "description": "Kênh nội dung xe cộ ở Hà Nội với slogan “Xe cộ vui vẻ, tiền nhiều thịt ít!”, chuyên review xe theo cách khiến người xem vừa cười vừa muốn đi rửa xe. Năm 2026, kênh lọt đề cử Car Choice Awards với video chiếc Toyota Vios 400 triệu “gây náo loạn phố cổ Hà Nội”. Truyền cảm hứng sống: không cần siêu xe, chỉ cần một chiếc Vios và rất nhiều tự tin."
+        }
+      ]
+    },
+    {
+      "slug": "thanh-tuu-cua-nam",
+      "name": "Thành tựu của năm",
+      "description": "Giải “Tao tự hào”: dành cho những thành tựu khiến cả nhóm vừa ngưỡng mộ, vừa khó hiểu, vừa muốn chụp màn hình gửi đi khắp nơi. Không đo bằng tiền bạc hay danh tiếng, mà bằng độ khó tin.",
+      "nominees": [
+        {
+          "name": "Ai đó quay lại với nyc nhưng không thành công",
+          "description": "Năm 2026, ai đó (ban tổ chức xin giấu tên) đã làm điều cả nhóm chỉ dám nghĩ: quay lại với người trong mộng bấy lâu. Rồi nhận ra cả hai đều đã thay đổi, không thể bước tiếp cùng nhau. Thành tựu không nằm ở kết quả, mà ở lòng dũng cảm bấm nút “nhắn tin” thêm một lần nữa. Ai đó biết là ai đó."
+        },
+        {
+          "name": "Chicung vươn tầm quốc tế",
+          "description": "Chicung chính thức hội nhập quốc tế bằng con đường ngoại giao nhân dân: trải nghiệm dating dàn trai “Liên Hợp Quốc” đến từ Pháp, Tây Ban Nha, Romania, Ma-rốc, Mỹ, Bồ Đào Nha và còn nữa. Bộ Ngoại giao chưa có ý kiến, nhưng bản đồ thế giới trong điện thoại Chicung thì đã kín cờ. Vươn tầm quốc tế, không cần hộ chiếu ngoại giao."
+        },
+        {
+          "name": "Kỹ sư người Việt Phan Đức Duy được UVBCT BTTWĐ TBCSTW Nguyễn Thanh Nghị chúc mừng",
+          "description": "Ngày 14/5/2026, đồng chí Nguyễn Thanh Nghị, Uỷ viên Bộ Chính trị, Bí thư Trung ương Đảng, Trưởng ban Chính sách, chiến lược Trung ương, dẫn đoàn khảo sát Trung tâm Nghiên cứu và Phát triển Samsung Việt Nam, nơi có khoảng 2.500 kỹ sư người Việt. Giữa hai nghìn rưỡi người, kỹ sư Phan Đức Duy, bạn của chúng ta, là người được trực tiếp hỏi thăm và lên luôn ảnh báo Nhân Dân. Từ nay mỗi buổi nhậu, cả nhóm đều có một thành viên từng “làm việc với lãnh đạo Trung ương”."
+        },
+        {
+          "name": "Mai Sơn chế tạo vũ khí",
+          "description": "Gia đình Mai Sơn đã có món cuốn trứ danh ở hạng mục Món ăn, nhưng năm 2026 Mai Sơn còn bổ sung một thành tựu ở tầm khác hẳn: tham gia chế tạo vũ khí huỷ diệt cho tập đoàn “V đỏ”. Chi tiết dự án được bảo mật tuyệt đối, ban tổ chức chỉ biết rằng từ nay không ai dám chê món cuốn nhà Mai Sơn nữa."
+        },
+        {
+          "name": "Hoà Đình vua trò chơi",
+          "description": "Liên tiếp giành quán quân nhiều giải board game trên khắp Hà Nội năm 2026, nối dài chuỗi thành công “trăm triệu” từ poker và baccarat năm 2025. Từ bàn cờ đến bàn bài, Hoà Đình chưa từng ngồi nhầm bàn. Ở các ván Boardgamevui của nhóm, luật bất thành văn là ai cũng được chơi, trừ khi muốn thắng."
+        },
+        {
+          "name": "Chen ăn bọ",
+          "description": "Chuyến đi Thái Lan năm 2026 của Chen khép lại bằng một thành tựu khiến cả nhóm nể phục: ăn trọn các loại bọ chiên mà người bình thường chỉ dám đứng chụp ảnh, vượt qua nỗi sợ côn trùng bấy lâu. Từ sợ côn trùng đến nhai côn trùng, một hành trình trưởng thành mà không khoá kỹ năng sống nào dạy được. Respect."
+        },
+        {
+          "name": "Chicung bị tâm thần",
+          "description": "Đề cử đặc biệt: do chính người trong cuộc tự đề cử như một thành tựu của bản thân. Ban tổ chức tôn trọng quyết định và không dám hỏi thêm. Chicung là cái tên duy nhất xuất hiện hai lần trong cùng một hạng mục: năm 2026 vừa vươn tầm quốc tế, vừa vươn tầm nội tâm."
+        }
+      ]
+    },
+    {
+      "slug": "co-so-giao-duc-cua-nam",
+      "name": "Cơ sở giáo dục của năm",
+      "description": "Ngôi trường gây tiếng vang nhất năm 2026, vì thành tích, vì tin tức, hoặc đơn giản vì đã từng đào tạo ra một vài thành viên ở đây.",
+      "nominees": [
+        {
+          "name": "THCS THPT Lương Thế Vinh",
+          "description": "Ngôi trường nổi tiếng kỷ luật bậc nhất Hà Nội, khai giảng năm học 2025-2026 với chủ đề “Kiến tạo trường học số”. Năm 2026, cái tên Lương Thế Vinh tiếp tục quen mặt trên báo, cả ở trang giáo dục lẫn trang... drama (xem hạng mục Drama của năm)."
+        },
+        {
+          "name": "HUST",
+          "description": "Đại học Bách khoa Hà Nội tuyển khoảng 9.700 chỉ tiêu cho 68 chương trình năm 2026, điểm chuẩn cao nhất 29,54 và riêng nhóm ngành bán dẫn có ngưỡng đầu vào riêng. Kỳ thi đánh giá tư duy TSA đợt 1 thu hút khoảng 17.000 thí sinh. Nơi đào tạo kỹ sư cho cả nước, và có lẽ cho cả nhóm chat này."
+        },
+        {
+          "name": "THPT Kim Liên",
+          "description": "Điểm chuẩn lớp 10 năm 2026 lên 26/30, đồng hạng cao nhất Hà Nội cùng Yên Hoà và Lê Quý Đôn - Hà Đông. Tháng 7/2026, trường khởi công xây dựng cơ sở mới. Kim Liên đang “lên đời” cả về điểm số lẫn cơ sở vật chất."
+        },
+        {
+          "name": "THPT Chuyên Tuyên Quang",
+          "description": "Kỳ thi tốt nghiệp THPT 2026, điểm thi Chuyên Tuyên Quang có 147 trên 154 điểm 10 môn Toán của cả tỉnh. Bộ GD&ĐT và công an vào cuộc, hơn 300 thí sinh phải thi lại toàn bộ vào tháng 8, và lần này không còn điểm 10 nào. Một thành tích ấn tượng đến mức phải kiểm tra lại."
+        },
+        {
+          "name": "Trường Tiểu học Carrington",
+          "description": "Lò đào tạo trẻ danh tiếng của Manchester United, nơi các thần đồng được nuôi dưỡng theo một triết lý độc đáo: không bao giờ lớn. Năm 2026, đội một tiếp tục chơi bóng với tinh thần học sinh tiểu học, hồn nhiên, vô tư và không chịu trách nhiệm về kết quả. Ngôi trường duy nhất có học sinh lĩnh lương tuần tính bằng trăm nghìn bảng."
+        }
+      ]
+    },
+    {
+      "slug": "phim-cua-nam",
+      "name": "Phim của năm",
+      "description": "Bộ phim đáng ra rạp nhất năm 2026: phim khiến khán giả xếp hàng, phim khiến khán giả tranh cãi, và phim khiến khán giả ra về với câu hỏi “mình vừa xem cái gì vậy?”.",
+      "nominees": [
+        {
+          "name": "Cô Hầu Gái",
+          "description": "“The Housemaid” của đạo diễn Paul Feig với Sydney Sweeney và Amanda Seyfried, ra rạp Việt Nam từ 26/12/2025, thu khoảng 400 triệu USD toàn cầu với kinh phí 35 triệu và trở thành thành công lớn nhất sự nghiệp của Sydney Sweeney. Phần 2 đã lên lịch tháng 12/2027, nên năm nay ban tổ chức đề cử phần 1, phần 2 xin hẹn mùa sau."
+        },
+        {
+          "name": "Doomsday",
+          "description": "Bom tấn Avengers: Doomsday ra rạp toàn cầu ngày 18/12/2026, riêng Việt Nam bán trước khoảng 500.000 vé, hơn 12,7 tỷ đồng chỉ trong 24 giờ. Phim có sự góp mặt của Sir Patrick Stewart trong vai Giáo sư X. Ra rạp sát mùa bình chọn, đề cử này đang được hưởng lợi thế sân nhà không nhỏ."
+        },
+        {
+          "name": "Thỏ ơi!",
+          "description": "Phim Tết 2026 của Trấn Thành cán mốc 300 tỷ đồng sau 9 ngày, 400 tỷ sau hai tuần, vượt cả “Bố Già” và giữ ngôi vương phòng vé gần hết năm, đến tháng 10 mới bị “Trại buôn người” soán ngôi. Thỏ chạy nhanh, nhưng năm 2026 có người chạy nhanh hơn."
+        },
+        {
+          "name": "Trại buôn người",
+          "description": "Phim của đạo diễn Toni Dương Bảo Anh ra rạp cuối tháng 9/2026, chạm 100 tỷ sau khoảng 3 ngày và khép lại với gần 500 tỷ đồng: phim Việt ăn khách nhất năm, đứng thứ ba lịch sử phòng vé Việt. Bộ phim đã làm được điều tưởng không thể: lấy ngôi vua phòng vé từ tay Trấn Thành."
+        },
+        {
+          "name": "Trại giam hạnh phúc",
+          "description": "Phim của đạo diễn Trung Lùn với Tuấn Trần, Ma Ran Đô, Lương Thế Thành, ra rạp 20/11/2026 và vượt 300 tỷ đồng, đứng thứ ba phòng vé Việt năm 2026. Đây là phim trăm tỷ thứ ba liên tiếp của Trung Lùn. Năm 2026, khán giả Việt có vẻ đặc biệt yêu thích các loại “trại”."
+        },
+        {
+          "name": "Mùa hè năm ấy",
+          "description": "Phim truyền hình thanh xuân vườn trường của VFC, lên sóng giờ vàng VTV3 từ 3/8/2026, kể câu chuyện ở hai mốc thời gian cách nhau 10 năm. Không ra rạp nhưng vẫn lọt đề cử Phim của năm, vì ở TAOChoice, xem tivi cùng bố mẹ cũng là một trải nghiệm điện ảnh."
+        },
+        {
+          "name": "Chị chị em em 3",
+          "description": "Phần ba của thương hiệu do Will Vũ sản xuất với Ninh Dương Lan Ngọc, Kỳ Duyên, Thiên Ân, ra rạp cuối tháng 10/2026 và vượt mốc 100 tỷ chỉ sau khoảng 10 ngày. Phim bị chê nhiều cảnh nóng, kịch bản thiếu logic, nhưng vẫn dẫn đầu phòng vé và tặng cõi mạng câu thoại “Chị Liễu, chị thắng rồi đấy”. Khen chê tuỳ người, doanh thu thì không cần tranh luận."
+        },
+        {
+          "name": "Fantastic 4",
+          "description": "“The Fantastic Four: First Steps” của Marvel ra rạp tháng 7/2025, thu hơn 500 triệu USD và trở thành phim Fantastic Four thành công nhất từ trước đến nay. Ra mắt từ năm ngoái mà năm nay mới được đề cử, đúng tốc độ xem phim của nhóm."
+        },
+        {
+          "name": "Mẹ Mìn",
+          "description": "Phim kinh dị với Minh Hằng và Nhật Kim Anh, ra rạp đầu tháng 12/2026 sau một lần dời lịch, thu khoảng 23 tỷ đồng sau 4 ngày và được khán giả bình chọn yêu thích tại HANIFF 2026. Phim còn để lại bài hát “Vòng quanh socola” ám ảnh cả cõi mạng. Lời khuyên: đừng xem một mình, và đừng nhận kẹo của người lạ."
+        },
+        {
+          "name": "Toy Story 5",
+          "description": "Pixar trở lại với Toy Story 5 ra rạp tháng 6/2026, có màn mở màn lớn nhất năm và là phim Hollywood đầu tiên của năm vượt 1 tỷ USD. Ba thập kỷ sau phần một, khán giả của Woody và Buzz giờ đã dắt con mình đi xem."
+        },
+        {
+          "name": "Backroom",
+          "description": "Phim kinh dị của A24 do YouTuber Kane Parsons, cha đẻ series “Backrooms” trên mạng, đạo diễn. Kinh phí khoảng 10 triệu USD nhưng có màn mở màn lớn nhất lịch sử A24 và vượt 400 triệu USD toàn cầu. Từ một truyền thuyết internet đến kỷ lục phòng vé: câu chuyện thành công đáng sợ nhất năm."
+        }
+      ]
+    },
+    {
+      "slug": "team-of-the-year",
+      "name": "Team of the Year",
+      "description": "Tập thể thể thao khiến chúng ta thức khuya, mất ngủ, mất tiền và mất niềm tin nhiều nhất năm, nhưng tuần sau vẫn xem tiếp. Năm nay mở rộng từ sân cỏ ra tận đường đua F1.",
+      "nominees": [
+        {
+          "name": "Manchester United FC",
+          "description": "Mùa 2025/26 kết thúc ở vị trí thứ ba và trở lại Champions League; mùa 2026/27 khởi đầu tệ nhất lịch sử Premier League, rơi xuống nhóm xuống hạng và sa thải huấn luyện viên lần thứ hai trong năm. Một tập thể mang lại cho cổ động viên đủ mọi cung bậc cảm xúc, trừ sự yên tâm."
+        },
+        {
+          "name": "CAHN",
+          "description": "Công an Hà Nội vô địch V.League 2025/26 sớm ba vòng với 64 điểm, hơn đội nhì 10 điểm, bất bại suốt lượt đi và nhận cả lời chúc mừng từ Chủ tịch FIFA. Đội hình có Quang Hải, cầu thủ hay nhất mùa giải, cùng Đình Bắc. Thắng nhiều đến mức đối thủ chỉ còn biết chấp hành."
+        },
+        {
+          "name": "SGP",
+          "description": "Saigon Phantom, “ông lớn” của Liên Quân Việt Nam, năm 2026 về nhì ĐTDV Mùa Xuân sau thất bại 2-4 trước FPT Flash ở chung kết. Đội nữ thì không để fan phải chờ: vô địch Queens of Glory 2026 với tỷ số 3-0. Một năm mà các cô gái gánh cả màu áo."
+        },
+        {
+          "name": "Arsenal FC",
+          "description": "Sau 22 năm chờ đợi, Arsenal vô địch Premier League 2025/26 với 85 điểm và hàng thủ ít bị thủng lưới nhất giải, vào cả chung kết Champions League nhưng thua PSG trên chấm luân lưu. Đến Giáng sinh 2026, “Pháo thủ” vẫn đứng đầu bảng. Câu “mùa sau là mùa của chúng ta” cuối cùng cũng đúng được một lần."
+        },
+        {
+          "name": "Mercedes F1",
+          "description": "Mùa đầu tiên của luật F1 mới năm 2026, Mercedes thắng liền sáu chặng mở màn và ẵm cú đúp vô địch, danh hiệu đội đua thứ 9 và là lần đầu kể từ 2021. Kimi Antonelli lên ngôi ở tuổi 20, nhà vô địch trẻ nhất lịch sử F1 với 10 chiến thắng. Đội duy nhất trong hạng mục không bao giờ thua vì cầu thủ lười chạy, chỉ thỉnh thoảng vì động cơ lười chạy."
+        },
+        {
+          "name": "Tây Ban Nha (World Cup 2026)",
+          "description": "Vô địch World Cup 2026 sau chiến thắng 1-0 trước Argentina ở hiệp phụ trận chung kết, chỉ thủng lưới đúng 1 bàn sau 8 trận, ít nhất lịch sử của một nhà vô địch. Rodri nhận Quả bóng vàng, Unai Simón giữ sạch lưới 7 trận, và Tây Ban Nha thành quốc gia đầu tiên cùng lúc giữ cả ngôi vô địch thế giới bóng đá nam lẫn nữ. Chung kết sút 20 lần, Argentina sút 2: đối thủ chủ yếu chạm bóng lúc giao bóng."
+        }
+      ]
+    },
+    {
+      "slug": "mon-an-cua-nam",
+      "name": "Món ăn của năm",
+      "description": "Món ăn được réo tên nhiều nhất mỗi khi ai đó hỏi “trưa nay ăn gì?”. Hạng mục duy nhất mà đề cử có thể bị ăn mất trước ngày công bố kết quả.",
+      "nominees": [
+        {
+          "name": "Chả cá",
+          "description": "Đặc sản Hà Nội với nghệ, thì là và mắm tôm, tiếp tục góp mặt trong Michelin Guide 2026 qua Chả Cá Thăng Long (Bib Gourmand). Một suất Lã Vọng nay khoảng 350.000 đồng một người, đủ để chả cá vừa là món ăn, vừa là một khoản đầu tư."
+        },
+        {
+          "name": "Pịa",
+          "description": "Nậm pịa, đặc sản Tây Bắc nấu từ lòng bò, lòng dê cùng phần “phân non” trong ruột non, vị đắng đặc trưng khiến người sành ăn mê mẩn, còn người ăn lần đầu thì mê man. Từng góp mặt ở Word of the year mùa trước, năm nay “pịa” chính thức được công nhận là một món ăn, theo đúng nghĩa đen."
+        },
+        {
+          "name": "Cuốn mẹ Mai Sơn",
+          "description": "Món cuốn đỉnh cao do chính mẹ Mai Sơn đứng bếp: thịt, chả, bún, dứa, cuốn chặt tay và chấm cùng nước chấm bí truyền mà đến nay chưa ai moi được công thức. Đề cử duy nhất của hạng mục không có trên Google Maps, nhưng lần nào dọn ra cũng hết sạch đĩa."
+        },
+        {
+          "name": "Bún đậu mắm tôm",
+          "description": "Món ăn quốc dân của dân văn phòng Hà Nội, đứng thứ 27 trong bảng xếp hạng món Việt của TasteAtlas năm 2026. Chưa có sao Michelin, nhưng có mặt trong mọi cuộc tranh cãi “mắm tôm hay nước mắm”. Ban tổ chức giữ quan điểm trung lập, nhưng đã gọi thêm chả cốm."
+        },
+        {
+          "name": "Lẩu Malatang",
+          "description": "Món lẩu cay Trung Hoa theo kiểu tự chọn topping, lan nhanh ở Việt Nam qua các video ngắn và những quán mở khắp phố. Báo chí năm 2026 còn đặt câu hỏi đây là cơ hội kinh doanh ngắn hạn hay canh bạc rủi ro. Với người ăn thì đơn giản hơn: chọn thật nhiều, lên cân xong mới hối hận."
+        },
+        {
+          "name": "Cơm sinh viên của bà Duy",
+          "description": "Quán cơm sinh viên nhỏ trên phố Tạ Quang Bửu, ngay cạnh khu sinh viên Bách Khoa, và cũng là nơi đã nuôi Duy khôn lớn. Năm 2026, mẹ Duy trở về cùng bà của Duy nhân rộng quy mô quán, chính thức mở màn hành trình trở lại ngôi vị “bà trùm kinh tế” sau biến cố vài năm trước. Từ một bếp cơm nhỏ, tham vọng giờ đã vươn xa hơn bốn bức tường quán. Đề cử duy nhất trong hạng mục vừa là một món ăn, vừa là một câu chuyện khởi nghiệp."
+        },
+        {
+          "name": "Laura cà phê",
+          "description": "Cà phê hoà tan của Nhật Kim Anh, nổi tiếng không nhờ vị mà nhờ cách quảng cáo: video nào cũng mở đầu bằng cảnh làm vườn, nấu cơm, sinh hoạt bình dị, rồi đột ngột chuyển sang “trong lúc chờ, mình pha một ly Laura cà phê của Nhật Kim Anh, vị nấm linh chi và đông trùng hạ thảo”. Năm 2026, câu thoại thành meme phủ sóng TikTok, Reels, được đọc bằng đủ thứ tiếng, đến mức người xem chỉ cần thấy cảnh yên bình là biết sắp “Laura cà phê”. Đồ uống duy nhất trong hạng mục được nhớ qua lời thoại nhiều hơn qua vị giác."
+        }
+      ]
+    },
+    {
+      "slug": "du-an-cua-nam",
+      "name": "Dự án của năm",
+      "description": "Những công trình thay đổi bộ mặt đất nước theo đúng nghĩa đen: đồi thành phẳng, ruộng thành sân golf, nhà dân thành “mặt bằng sạch”. Hạng mục vinh danh tinh thần “cứ khởi công đã, giải phóng mặt bằng tính sau”.",
+      "nominees": [
+        {
+          "name": "Vin Làng Vân",
+          "description": "Siêu dự án 512 ha dưới chân đèo Hải Vân, nơi gần 30 ha rừng sản xuất được “chuyển đổi mục đích” và mấy quả đồi được san phẳng nhanh đến mức tấm ảnh trước-sau trên Threads tháng 7/2026 khiến cõi mạng tưởng mình nhìn nhầm. 2.057 hộ dân phải nhường đất, Đà Nẵng lần đầu phải cưỡng chế cả việc… đo đạc, còn báo cáo đánh giá tác động môi trường thì kịp nhắc tới sông Đáy, Quốc lộ 32 và một địa danh ở Bình Định. Đánh giá kỹ đến mức đánh giá luôn cả những nơi cách hàng trăm cây số."
+        },
+        {
+          "name": "SA,TMN?",
+          "description": "Dự án phim ngắn “Sơn à, Thế Mai nhé?”. Nội dung, dàn diễn viên và ngày ra mắt: pending. Ban tổ chức cũng chưa có thêm thông tin, nhưng chỉ riêng cái tên đã đủ khiến cả nhóm tò mò."
+        },
+        {
+          "name": "Vành đai 2.5",
+          "description": "Tuyến đường dài khoảng 20 km nằm trên bản vẽ hơn chục năm vì giải phóng mặt bằng, có phường được giao nhiệm vụ “khẩn cấp” và bàn giao được đúng 0 m². Tháng 10/2026, đoạn Nguyễn Trãi – Đầm Hồng thông xe theo phương án “vừa lưu thông vừa hoàn thiện”, một tinh thần mà người Hà Nội đã quá quen. Con số 2.5 giờ có thể hiểu là số thập kỷ chờ đợi."
+        },
+        {
+          "name": "Đại lộ sông Hồng",
+          "description": "Trục đại lộ cảnh quan dài khoảng 80 km, vốn khoảng 737.000 tỷ đồng, chạy đến tận năm 2038, đi qua khu vực có khoảng 70.000 hộ dân và cần tới 79.000-85.000 lô đất, căn hộ tái định cư. Thành phố cam kết “tái định cư đi trước”, còn người dân thì đang đi trước một bước: hỏi xem mình sẽ đi đâu. Cảnh quan chắc chắn sẽ rất đẹp, chủ yếu dành cho những ai còn ở lại để ngắm."
+        },
+        {
+          "name": "Tuyến Metro HN",
+          "description": "Tuyến Nhổn - Ga Hà Nội khởi công năm 2010 với hẹn hoàn thành năm 2016, đến nay đã lùi hạn khoảng 7-9 lần, vốn đội lên gần gấp đôi thành khoảng 34.800 tỷ đồng và được báo chí âu yếm gọi là “siêu rùa”. Năm 2026, hai robot đào hầm mang tên “Thần Tốc” và “Táo Bạo” đã về đích, còn đoạn ngầm hẹn chạy cuối năm 2027. Những cái tên đầy hy vọng cho một dự án trễ hẹn hơn chục năm."
+        },
+        {
+          "name": "Tháp Trump",
+          "description": "Khu sân golf và đô thị Trump International Hưng Yên 1,5 tỷ USD, nơi thương hiệu Trump chỉ cho thuê cái tên, còn nông dân Hưng Yên góp cả ruộng. Theo Reuters, mức bồi thường khoảng 12-30 USD/m², có nơi kèm thêm ít gạo, cho đất của gần 5.000 hộ; giai đoạn 1 “cơ bản hoàn thành” giải phóng mặt bằng sau loạt thông báo thu hồi. Chưa kể Trump Tower Hà Nội và Thủ Thiêm đang xếp hàng. Cánh đồng vẫn sẽ xanh, chỉ là không còn ai được cấy."
+        },
+        {
+          "name": "Sự kiện 10 năm Liên Quân",
+          "description": "Liên Quân 10 Fest – Thập Niên Gắn Kết diễn ra 7-8/11/2026 tại Sân vận động Mỹ Đình, với hơn 22.000 khán giả cho đêm nhạc và trận chung kết ĐTDV Mùa Đông 2026 tìm ra “Nhà Vua của thập kỷ”. Mười năm, cả một thế hệ đã lớn lên cùng câu hỏi “đi rừng đâu rồi?”."
+        },
+        {
+          "name": "XanhSM bành trướng Ấn Độ",
+          "description": "Taxi điện Xanh SM chính thức lăn bánh tại New Delhi từ 5/6/2026, nhắm tới đội xe 10.000 chiếc ở vùng thủ đô Ấn Độ và cạnh tranh trực tiếp với Uber, Ola. Từ Việt Nam sang Lào, Indonesia, Philippines rồi Ấn Độ, màu xanh ngọc mở rộng lãnh thổ nhanh hơn bất kỳ tuyến metro nào trong nước."
+        }
+      ]
+    },
+    {
+      "slug": "dictator-of-the-year",
+      "name": "Dictator of the year",
+      "description": "Giải thưởng dành cho những cá nhân thể hiện năng lực kiểm soát, áp đảo và ra quyết định vượt trội trong năm 2026, ở bất kỳ lĩnh vực nào, kể cả sân cỏ. Một hạng mục mang tính châm biếm, vui là chính.",
+      "nominees": [
+        {
+          "name": "Tô Lâm",
+          "description": "Năm 2026, ông được bầu lại làm Tổng Bí thư (23/1) và được Quốc hội bầu làm Chủ tịch nước (7/4) với 495/495 phiếu tán thành, đảm nhiệm cùng lúc cả hai cương vị. Tỷ lệ tán thành 100% là con số mà mọi đề cử khác trong hạng mục này chỉ có thể mơ."
+        },
+        {
+          "name": "Vượng Vin",
+          "description": "Tỷ phú Phạm Nhật Vượng trở thành người giàu nhất Đông Nam Á vào tháng 4/2026 và lên khoảng hạng 57 thế giới vào tháng 9. Từ nhà, xe, taxi đến những dự án nghìn tỷ, hệ sinh thái Vin có mặt ở mọi ngóc ngách đời sống. Một đế chế không cần quân đội, chỉ cần màu xanh ngọc."
+        },
+        {
+          "name": "Donald Trump",
+          "description": "Năm thứ hai của nhiệm kỳ mới, Donald Trump ký sắc lệnh hành pháp với tốc độ vượt cả nhiệm kỳ đầu, được giới phân tích nhận xét là dùng quyền hành pháp với rất ít giới hạn. Bầu cử giữa kỳ tháng 11/2026, đảng Dân chủ giành lại cả hai viện. Còn thương hiệu của ông thì vẫn tiếp tục mọc lên ở Việt Nam."
+        },
+        {
+          "name": "Mbappe",
+          "description": "Vua phá lưới World Cup 2026 với 10 bàn, cầu thủ đầu tiên giành Chiếc giày vàng ở hai kỳ World Cup và là người ghi nhiều bàn nhất lịch sử giải đấu với 22 bàn. Pháp dừng bước ở bán kết, còn anh thành nhân vật chính của trào lưu “Độc tài Mbappé”. Một nhà độc tài trong vòng cấm, và chỉ trong vòng cấm."
+        },
+        {
+          "name": "Putin",
+          "description": "Năm 2026, cuộc chiến ở Ukraine vẫn chưa có lệnh ngừng bắn dù đặc phái viên Mỹ bay qua bay lại và khoảng sáu cuộc điện thoại với Trump. Đảng Nước Nga Thống nhất giành 349/450 ghế Duma trong cuộc bầu cử tháng 9, sau khi một đảng đối lập bị gạch khỏi lá phiếu. Họp báo cuối năm kéo dài gần 4 giờ, kể cả khoảng lặng cố nhớ lời quốc ca. Nhà độc tài kỳ cựu, góp mặt để nhắc các đề cử còn lại thế nào mới là chuyên nghiệp."
+        },
+        {
+          "name": "Netanyahu",
+          "description": "19 năm làm Thủ tướng, lâu nhất lịch sử Israel, và năm 2026 ông làm đủ mọi thứ: cùng Mỹ mở cuộc chiến với Iran từ tháng 2, xin ân xá cho vụ án tham nhũng mà không nhận tội, đăng video chứng minh mình còn sống thì bị nghi là deepfake. Không giành đủ đa số ở cuộc bầu cử tháng 10, mất ghế ngày 10/12, năm ngày sau ông đăng ngay clip AI kiểu Kẻ Huỷ Diệt với câu “I'll be back”. Nhà độc tài duy nhất trong hạng mục đã mất ghế, nhưng rõ ràng chưa mất hy vọng."
+        }
+      ]
+    },
+    {
+      "slug": "visual-of-the-year",
+      "name": "Visual of the Year",
+      "description": "Những gương mặt khiến năm 2026 của chúng ta tươi sáng hơn. Ban tổ chức chỉ ghi nhận đề cử, không chịu trách nhiệm về lịch sử tìm kiếm của người bình chọn.",
+      "nominees": [
+        {
+          "name": "Karina",
+          "description": "“Nữ thần Waterbomb” 2026, gương mặt Met Gala cùng Prada và đại sứ của hàng loạt nhãn hàng, Karina (aespa) có một năm mà ống kính nào cũng muốn hướng về. Đây là đề cử thứ hai của Karina tại TAOChoice năm nay, và ban tổ chức không thấy có gì sai."
+        },
+        {
+          "name": "Ánh sáng AZA",
+          "description": "Sinh năm 2006, cựu thành viên SGO48, thí sinh Việt duy nhất ở Chuang Asia và thành viên nhỏ tuổi nhất Em Xinh “Say Hi” 2025. Gương mặt trẻ trung với nụ cười rạng rỡ, đúng như cái tên: Ánh Sáng."
+        },
+        {
+          "name": "Melody Marks",
+          "description": "Một gương mặt quen thuộc với không ít thành viên trong nhóm, dù chưa ai thừa nhận đã biết từ đâu. Ban tổ chức xin phép không giới thiệu thêm và nhắc lại: hạng mục này không chịu trách nhiệm về lịch sử tìm kiếm của người bình chọn."
+        },
+        {
+          "name": "Wonhee",
+          "description": "Thành viên ILLIT dẫn đầu bảng xếp hạng danh tiếng thương hiệu cá nhân idol thế hệ mới đầu năm 2026, có show thực tế riêng “Wonhee is 20” và từng làm khách mời dự báo thời tiết trên JTBC. Gương mặt khiến người xem quên mất hôm đó trời nắng hay mưa."
+        },
+        {
+          "name": "Hanni",
+          "description": "Sau chuỗi tranh chấp với ADOR, Hanni trở lại cùng NewJeans trong loạt video mùa hè 2026, rồi tháng 12 được thông báo sẽ hoạt động solo. Cô gái mang dòng máu Việt vẫn là thành viên được fan Việt nhắc đến nhiều nhất, và là lý do không ít người lại bật “Ditto”."
+        },
+        {
+          "name": "Asa",
+          "description": "Thành viên BABYMONSTER với màn solo “Temple” tại Kyocera Dome Osaka trong tour “CHOOM”, đồng thời là thành viên đầu tiên của nhóm đăng ký sáng tác tại KOMCA. Năm 2026, fan còn phát hiện cô giống Ada Wong của Resident Evil đến bất ngờ. Xinh, giỏi, và có khả năng gây sát thương diện rộng."
+        },
+        {
+          "name": "Go Youn Jung",
+          "description": "Nữ chính của “Can This Love Be Translated?” trên Netflix và “We Are All Trying Here” trên JTBC năm 2026. Một năm dày đặc phim, và một gương mặt khiến khán giả quên đọc phụ đề."
+        },
+        {
+          "name": "Aryminh",
+          "description": "Gương mặt quen thuộc trên các nền tảng nội dung trả phí, được giới thiệu là người Malaysia gốc Việt. Cũng như một đề cử khác trong hạng mục, ban tổ chức xin phép không giới thiệu thêm và không chịu trách nhiệm về lịch sử tìm kiếm của người bình chọn."
+        },
+        {
+          "name": "Lẩu",
+          "description": "Ai biết thì biết."
+        },
+        {
+          "name": "MC Như Bình",
+          "description": "Võ Phan Như Bình, sinh năm 2001, “nàng thơ Liên Quân”, dẫn chương trình từ năm lớp 7 và là MC chính của Liên Quân 10 Fest tại Mỹ Đình năm 2026. Chưa hết, năm nay cô còn lấy chứng chỉ HSK4, IELTS và chuẩn bị học thạc sĩ điện ảnh. Visual duy nhất trong hạng mục khiến người xem vừa ngắm vừa tự thấy mình lười."
+        },
+        {
+          "name": "Mimeo",
+          "description": "Tuyển thủ Liên Quân nữ của One Star Esports, nổi tiếng với kính tròn, tóc tết và những cú bắn tim trên sóng. Tại Queens of Glory 2026, đội cô về nhì nhưng riêng Mimeo ôm về hai giải “Nội dung nổi bật” và “Cá tính truyền thông”. Thua trận chung kết, thắng trận chung kết… trái tim khán giả."
         }
       ]
     },
     {
       "slug": "game-of-the-year",
       "name": "Game of the year",
-      "description": "",
+      "description": "Tựa game chiếm nhiều thời gian của chúng ta nhất năm 2026, tính cả thời gian chơi lẫn thời gian chờ ra mắt.",
       "nominees": [
         {
-          "name": "Liên Quân Mobile",
-          "description": ""
+          "name": "Boardgamevui",
+          "description": "Nền tảng board game trên web của người Việt: mở link là chơi, không cần cài, không bắt đăng ký, không quảng cáo, với hơn 70 trò từ Tiến Lên, Ma Sói, Avalon đến Catan, do một người duy nhất xây dựng và vận hành. Nơi các cuộc tụ tập bắt đầu bằng “làm ván nhanh” và kết thúc lúc 2 giờ sáng."
         },
         {
-          "name": "Geoguessr",
-          "description": ""
+          "name": "Liên Quân",
+          "description": "Tròn 10 tuổi trong năm 2026, Liên Quân Mobile mừng sinh nhật bằng Liên Quân 10 Fest tại Mỹ Đình, góp mặt ở Esports World Cup 2026 và vẫn là trò chơi quốc dân của nhiều thế hệ. Mười năm, meta thay đổi liên tục, chỉ có câu “team ăn hại” là trường tồn."
         },
         {
-          "name": "The Ghost",
-          "description": ""
+          "name": "GTA 6",
+          "description": "Sau nhiều lần lùi lịch, GTA 6 cuối cùng cũng ra mắt ngày 19/11/2026, thu khoảng 3,79 tỷ USD và 32,5 triệu bản ngay ngày đầu, được Take-Two gọi là màn ra mắt giải trí lớn nhất lịch sử. Tựa game được chờ lâu đến mức không ít người đã kịp tốt nghiệp, đi làm và lập gia đình trong lúc chờ."
         },
         {
-          "name": "Brother Hai's Pho Restaurant",
-          "description": ""
+          "name": "Pes",
+          "description": "Konami đã đổi tên thành eFootball từ lâu, nhưng với cả nhóm thì mãi mãi là PES. Năm 2026 dòng game tròn 30 tuổi, vượt 1 tỷ lượt tải và có cả phiên bản Switch 2. Đá với máy thì dễ, đá với bạn thì mất tình anh em."
+        }
+      ]
+    },
+    {
+      "slug": "drama-cua-nam",
+      "name": "Drama của năm",
+      "description": "Những câu chuyện khiến cả cõi mạng phải hóng: có lùm xùm, có tranh cãi, có phần sau. Hạng mục này không phân xử đúng sai, chỉ ghi nhận độ nóng.",
+      "nominees": [
+        {
+          "name": "Gốc cây 55 (NSC)",
+          "description": "Cái cây được quan tâm nhất Hà Nội năm 2026. Trước số 55 Nguyễn Huy Tự, nơi chiếc BMW do ông Nguyễn Sỹ Cương, nguyên Phó Chủ nhiệm Uỷ ban Đối ngoại của Quốc hội, cầm lái gây tai nạn tháng 5/2025, người trẻ kéo đến đặt hoa; hoa bị dọn, cây có người canh, con số 55 bị sơn đè. Người lái được miễn truy cứu trách nhiệm hình sự (theo RFA), còn cái cây thì không được miễn gì cả."
         },
         {
-          "name": "PES",
-          "description": ""
+          "name": "Sông dài",
+          "description": "Trường Giang, dịch nghĩa Hán Việt là “sông dài”, có một năm 2026 dài đúng như tên. Tháng 9, cõi mạng đào lại hàng loạt clip gameshow cũ với những màn ôm hôn, đụng chạm quá đà với nữ nghệ sĩ và các câu đùa kém duyên; ngày 14/9 anh xin lỗi vì “chưa đủ tinh tế, chưa đủ chín chắn” rồi xin nghỉ một buổi ghi hình để “suy ngẫm”. Đến tháng 11, phía luật sư thông báo đã xử lý hàng chục nghìn tài khoản. Cùng năm đó, clip “Hồi chiều trời mưa” của anh lại thành trend: sông dài, nhưng drama còn dài hơn."
         },
         {
-          "name": "Tiki-taka-toe",
-          "description": ""
+          "name": "PUBG global ban 2 tuyển thủ Việt Nam",
+          "description": "Tháng 9/2026, hai tuyển thủ Việt Himass và TanVuu bị loại khỏi giải giao hữu PUBG Asia Stars vì dùng livestream của đối thủ để săn nữ streamer Soopi (Gen.G), rồi bị KRAFTON cấm thi đấu vĩnh viễn và khoá tài khoản, chỉ một ngày sau khi chính KRAFTON xin lỗi vì luật chưa rõ ràng. Cộng đồng phẫn nộ, quán net gỡ game, Độ Mixi xoá PUBG ngay trên sóng với lời chào “Tạm biệt và không hẹn gặp lại”. Một ván đấu mà người thua là cả server Việt Nam."
         },
         {
-          "name": "Quiz.com",
-          "description": ""
+          "name": "Văn Thuỳ Dương",
+          "description": "Tháng 12/2026, phó hiệu trưởng Lương Thế Vinh công bố đã chịu bạo lực gia đình suốt 8 năm, và chỉ sau vài giờ cõi mạng đã kịp mở phiên toà bình luận, lôi lại đủ thứ từ hình xăm ngày khai giảng 2021 đến nội quy nhà trường. Câu chuyện thì nghiêm túc, nhưng tốc độ dân mạng chuyển từ “thương cảm” sang “phân tích động cơ” thì xứng đáng một giải riêng."
         },
         {
-          "name": "Liqi",
-          "description": ""
+          "name": "Sách của GS. Nguyễn Thành Nam",
+          "description": "Lộ trình xuất bản nhanh nhất năm 2026: ra mắt tháng 4, được khen, bị thu hồi, tác giả bị bắt tháng 7, đến tháng 12 nhận 6 năm tù và 1.317 cuốn sách bị tiêu huỷ. “Chuyện với Thanh” của nhà đồng sáng lập FPT kể lại cuộc đời Hồ Chí Minh bằng ngôn ngữ Gen Z, và Gen Z đã học được bài học lịch sử quan trọng nhất: viết về lịch sử thì cẩn thận kẻo chính mình thành lịch sử."
+        },
+        {
+          "name": "Đại án Thapcam TV",
+          "description": "Năm 2026, Bộ Công an triệt phá đường dây Xôi Lạc TV với hàng chục bị can và hơn 300 tỷ đồng bị kê biên; các kênh Cà Khịa, Mì Tôm và Thập Cẩm bị cho là có liên quan và tiếp tục bị điều tra. Hàng triệu người hâm mộ mất chỗ xem bóng miễn phí, đúng vào năm có World Cup. Drama lớn nhất của dân xem bóng đá đêm."
+        },
+        {
+          "name": "Tuấn Tự Do",
+          "description": "Bậc thầy content F&B: tháng 1 giảng giải về “hiệu ứng đám đông” trong ngành ăn uống, tháng 11 tự mình thành ví dụ minh hoạ khi đăng clip kèm hiệu ứng hài tại hiện trường vụ nổ khiến 7 người thiệt mạng ở Đống Đa. Bài xin lỗi viết hai lần, clip xoá một lần. Hiệu ứng đám đông lần này đến đúng hẹn, chỉ có điều là đám đông ném đá."
+        },
+        {
+          "name": "Gian lận thi ĐH Chuyên Tuyên Quang",
+          "description": "Từ 147 điểm 10 môn Toán ở một điểm thi đến cuộc điều tra của Bộ Công an với hàng chục người bị khởi tố, vụ gian lận tại điểm thi Chuyên Tuyên Quang là cú sốc lớn nhất mùa thi 2026. Hơn 300 thí sinh phải thi lại, điểm trung bình môn Toán rơi từ hơn 9,5 xuống khoảng 6,2. Một kỳ thi mà điểm thật còn gây bất ngờ hơn điểm giả."
+        },
+        {
+          "name": "Jensen Huang ngoại tình với người bị nghi là điệp viên Trung Quốc",
+          "description": "Tháng 11/2026, sau loạt bài của New York Times và WSJ dẫn đánh giá tình báo Mỹ cho rằng nữ doanh nhân Alice Huang được an ninh Trung Quốc tuyển mộ, Jensen Huang gửi thư nội bộ thừa nhận đã không chung thuỷ với vợ. Vài ngày sau ông từ chức, 11 ngày sau được hội đồng quản trị mời lại, kèm mức lương 1 USD/năm và 12 tiếng điều trần kín với Quốc hội, nơi câu trả lời phổ biến nhất là “tôi không nhớ”. Bắc Kinh gọi chuyện điệp viên là bịa đặt, còn cổ phiếu Nvidia thì bốc hơi khoảng 855 tỷ USD so với đỉnh. Chiếc áo da vẫn bóng, chỉ có hình ảnh là hơi trầy."
         }
       ]
     }

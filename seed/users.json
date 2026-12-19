@@ -1,0 +1,22 @@
+{
+  "_huong_dan": [
+    "File này chỉ dùng để THÊM tài khoản. Sửa xong thì khởi động lại server, hoặc bấm 'Đồng bộ từ seed/users.json' ở tab Tài khoản trên trang quản trị.",
+    "Mỗi tên đăng nhập chỉ được tạo một lần. Đổi tên, đặt lại mật khẩu, xoá tài khoản: làm trên trang quản trị, file này không ghi đè.",
+    "Tài khoản mới dùng defaultPassword và sẽ được mời đổi mật khẩu ở lần đăng nhập đầu.",
+    "Muốn thêm khách: tăng guests.count (vd 50 -> 60 sẽ tạo thêm user51..user60).",
+    "admin.password chỉ dùng khi chưa có tài khoản quản trị nào (lần chạy đầu tiên)."
+  ],
+  "admin": { "username": "admin", "password": "Admin@123" },
+  "defaultPassword": "123456",
+  "users": [
+    { "username": "hoatd", "displayName": "" },
+    { "username": "chictl", "displayName": "" },
+    { "username": "duypd", "displayName": "" },
+    { "username": "sonmt", "displayName": "" },
+    { "username": "minhnd", "displayName": "" },
+    { "username": "quynhvd", "displayName": "" },
+    { "username": "linhvpd", "displayName": "" },
+    { "username": "linhhd", "displayName": "" }
+  ],
+  "guests": { "prefix": "user", "count": 50, "displayName": "Khách" }
+}

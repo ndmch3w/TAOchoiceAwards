@@ -17,14 +17,21 @@ const PUBLIC_DIR = path.join(ROOT, 'public');
 const DATA_DIR = process.env.DATA_DIR ? path.resolve(process.env.DATA_DIR) : path.join(ROOT, 'data');
 const UPLOAD_DIR = path.join(DATA_DIR, 'uploads');
 const SEED_FILE = path.join(ROOT, 'seed', 'nominees.json');
+const USERS_FILE = path.join(ROOT, 'seed', 'users.json');
 const ADMIN_PASSWORD_FILE = path.join(DATA_DIR, 'admin-password.txt');
 
 const SESSION_COOKIE = 'tc_session';
 const SESSION_DAYS = 30;
 const MAX_IMAGE_BYTES = 5 * 1024 * 1024;
-// Sau khi bình chọn một hạng mục, phải chờ bấy nhiêu giờ mới được bầu thêm 1 phiếu ở hạng mục đó.
+// Một "lượt" ở mỗi hạng mục kéo dài bấy nhiêu giờ, tính từ phiếu đầu tiên của lượt. Hết lượt mới được bầu lượt mới.
 const VOTE_COOLDOWN_HOURS = Number(process.env.VOTE_COOLDOWN_HOURS) > 0 ? Number(process.env.VOTE_COOLDOWN_HOURS) : 4;
 const VOTE_COOLDOWN_MS = VOTE_COOLDOWN_HOURS * 3600 * 1000;
+// Trong một lượt, ở mỗi hạng mục: tối đa bấy nhiêu phiếu "TAO chọn" (+1, mỗi phiếu một đề cử khác nhau, mặc định 4) và "TAO không chọn" (−1, mặc định 1).
+// Một đề cử đã "chọn" thì không "không chọn" được trong cùng lượt, và ngược lại.
+const ROUND_RULES = {
+  up: Number(process.env.VOTE_UP_PER_ROUND) > 0 ? Math.floor(Number(process.env.VOTE_UP_PER_ROUND)) : 4,
+  down: Number(process.env.VOTE_DOWN_PER_ROUND) >= 0 ? Math.floor(Number(process.env.VOTE_DOWN_PER_ROUND)) : 1,
+};
 const TRUST_PROXY = process.env.TRUST_PROXY === '1';
 
 fs.mkdirSync(UPLOAD_DIR, { recursive: true });
@@ -68,31 +75,51 @@ db.exec(`
 
 const now = () => new Date().toISOString();
 
-// Mỗi dòng là 1 phiếu: một tài khoản có thể có nhiều phiếu trong cùng hạng mục (cách nhau tối thiểu VOTE_COOLDOWN_HOURS).
+// must_change_password = 1: tài khoản đang dùng mật khẩu do file seed hoặc quản trị viên đặt;
+// trang bình chọn sẽ mời người dùng đổi mật khẩu khi đăng nhập.
+if (!db.prepare('PRAGMA table_info(users)').all().some((c) => c.name === 'must_change_password')) {
+  db.exec('ALTER TABLE users ADD COLUMN must_change_password INTEGER NOT NULL DEFAULT 0');
+}
+
+// Mỗi dòng là 1 phiếu: value = +1 ("TAO chọn") hoặc −1 ("TAO không chọn").
+// round_start là thời điểm bắt đầu lượt chứa phiếu đó (phiếu đầu tiên của lượt có round_start = created_at).
 const VOTES_SCHEMA = `
   CREATE TABLE IF NOT EXISTS votes (
     id INTEGER PRIMARY KEY,
     user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
     category_id INTEGER NOT NULL REFERENCES categories(id) ON DELETE CASCADE,
     nominee_id INTEGER NOT NULL REFERENCES nominees(id) ON DELETE CASCADE,
+    value INTEGER NOT NULL DEFAULT 1 CHECK (value IN (1, -1)),
+    round_start TEXT NOT NULL DEFAULT '',
     created_at TEXT NOT NULL
   );
   CREATE INDEX IF NOT EXISTS votes_nominee ON votes(nominee_id);
-  CREATE INDEX IF NOT EXISTS votes_user_category ON votes(user_id, category_id, created_at);
+  CREATE INDEX IF NOT EXISTS votes_user_round ON votes(user_id, category_id, round_start);
 `;
 {
-  // Bản đầu tiên lưu "mỗi tài khoản 1 lựa chọn mỗi hạng mục"; chuyển các lựa chọn đó thành phiếu.
   const columns = db.prepare('PRAGMA table_info(votes)').all().map((c) => c.name);
   if (columns.length > 0 && !columns.includes('id')) {
+    // Bản đầu tiên lưu "mỗi tài khoản 1 lựa chọn mỗi hạng mục"; chuyển các lựa chọn đó thành phiếu "TAO chọn".
     transaction(() => {
       db.exec('DROP INDEX IF EXISTS votes_nominee; ALTER TABLE votes RENAME TO votes_v1;');
       db.exec(VOTES_SCHEMA);
       db.exec(`
-        INSERT INTO votes(user_id, category_id, nominee_id, created_at)
-          SELECT user_id, category_id, nominee_id, updated_at FROM votes_v1;
+        INSERT INTO votes(user_id, category_id, nominee_id, value, round_start, created_at)
+          SELECT user_id, category_id, nominee_id, 1, updated_at, updated_at FROM votes_v1;
         DROP TABLE votes_v1;`);
     });
     console.log('✓ Đã chuyển dữ liệu phiếu bầu sang định dạng mới (nhiều phiếu mỗi hạng mục).');
+  } else if (columns.length > 0 && !columns.includes('value')) {
+    // Bản thứ hai chỉ có phiếu thuận, mỗi phiếu một lượt riêng.
+    transaction(() => {
+      db.exec(`
+        ALTER TABLE votes ADD COLUMN value INTEGER NOT NULL DEFAULT 1 CHECK (value IN (1, -1));
+        ALTER TABLE votes ADD COLUMN round_start TEXT NOT NULL DEFAULT '';
+        UPDATE votes SET round_start = created_at;
+        DROP INDEX IF EXISTS votes_user_category;`);
+      db.exec(VOTES_SCHEMA);
+    });
+    console.log('✓ Đã thêm phiếu "TAO không chọn" và lượt bình chọn vào dữ liệu phiếu bầu.');
   } else {
     db.exec(VOTES_SCHEMA);
   }
@@ -169,10 +196,12 @@ function seedIfEmpty() {
 function ensureAdmin() {
   const { n } = db.prepare("SELECT COUNT(*) AS n FROM users WHERE role = 'admin'").get();
   if (n > 0) return;
-  const password = process.env.ADMIN_PASSWORD || generatePassword(12);
-  db.prepare("INSERT INTO users(username, display_name, password_hash, role, created_at) VALUES('admin', 'Quản trị viên', ?, 'admin', ?)")
-    .run(hashPassword(password), now());
-  if (!process.env.ADMIN_PASSWORD) {
+  const fromFile = readUsersFile().admin;
+  const password = process.env.ADMIN_PASSWORD || fromFile.password || generatePassword(12);
+  db.prepare("INSERT INTO users(username, display_name, password_hash, role, created_at) VALUES(?, 'Quản trị viên', ?, 'admin', ?)")
+    .run(fromFile.username || 'admin', hashPassword(password), now());
+  markSeeded([fromFile.username || 'admin']);
+  if (!process.env.ADMIN_PASSWORD && !fromFile.password) {
     fs.writeFileSync(
       ADMIN_PASSWORD_FILE,
       `Tài khoản quản trị TAOChoice Awards\r\nTên đăng nhập: admin\r\nMật khẩu: ${password}\r\n\r\nHãy đăng nhập tại /admin và đổi mật khẩu (tệp này sẽ tự xoá sau khi đổi).\r\n`,
@@ -187,9 +216,79 @@ function ensureAdmin() {
   }
 }
 
-seedIfEmpty();
-ensureAdmin();
-db.prepare('DELETE FROM sessions WHERE expires_at < ?').run(Date.now());
+/* --------------------------------------------------------- users.json */
+// seed/users.json chỉ dùng để THÊM tài khoản: mỗi tên đăng nhập trong file được tạo đúng một lần
+// (ghi nhớ trong settings.seeded_usernames). Đổi tên, đặt lại mật khẩu, xoá: làm trên trang quản trị,
+// lần đồng bộ sau sẽ không tạo lại tài khoản đã đổi tên hoặc đã xoá.
+
+function readUsersFile() {
+  const empty = { admin: {}, defaultPassword: '', users: [] };
+  if (!fs.existsSync(USERS_FILE)) return empty;
+  let raw;
+  try {
+    raw = JSON.parse(fs.readFileSync(USERS_FILE, 'utf8'));
+  } catch (err) {
+    console.warn(`! seed/users.json không đọc được (${err.message}) — bỏ qua.`);
+    return empty;
+  }
+  const users = [];
+  for (const item of Array.isArray(raw.users) ? raw.users : []) {
+    if (typeof item === 'string') users.push({ username: item, displayName: '' });
+    else if (item && typeof item.username === 'string') users.push({ username: item.username, displayName: item.displayName || '' });
+  }
+  const guests = raw.guests || {};
+  const count = Math.min(Math.max(Number(guests.count) || 0, 0), 1000);
+  for (let i = 1; i <= count; i++) {
+    users.push({ username: `${guests.prefix || 'user'}${i}`, displayName: guests.displayName ? `${guests.displayName} ${i}` : '' });
+  }
+  return {
+    admin: raw.admin && typeof raw.admin === 'object' ? raw.admin : {},
+    defaultPassword: typeof raw.defaultPassword === 'string' ? raw.defaultPassword : '',
+    users,
+  };
+}
+
+function seededUsernames() {
+  try {
+    return new Set(JSON.parse(getSetting('seeded_usernames', '[]')));
+  } catch {
+    return new Set();
+  }
+}
+function markSeeded(names) {
+  const seen = seededUsernames();
+  for (const name of names) seen.add(name);
+  setSetting('seeded_usernames', JSON.stringify([...seen].sort()));
+}
+
+/** Tạo các tài khoản trong seed/users.json chưa từng được tạo. Trả về danh sách vừa tạo. */
+function syncUsersFromFile() {
+  const file = readUsersFile();
+  const seen = seededUsernames();
+  const created = [];
+  const skipped = [];
+  transaction(() => {
+    for (const item of file.users) {
+      let username;
+      try {
+        username = cleanUsername(item.username);
+      } catch (err) {
+        skipped.push({ username: String(item.username).slice(0, 64), reason: err.message });
+        continue;
+      }
+      if (seen.has(username)) continue;
+      seen.add(username);
+      if (db.prepare('SELECT 1 FROM users WHERE username = ?').get(username)) continue; // đã có sẵn, giữ nguyên
+      const password = file.defaultPassword.length >= 6 ? file.defaultPassword : generatePassword(8);
+      const displayName = String(item.displayName || '').trim().slice(0, 80);
+      createUser({ username, displayName, password, role: 'user', mustChange: true });
+      created.push({ username, displayName, password, role: 'user' });
+    }
+    setSetting('seeded_usernames', JSON.stringify([...seen].sort()));
+  });
+  return { created, skipped };
+}
+
 
 /* ---------------------------------------------------------------- HTTP */
 
@@ -296,15 +395,18 @@ function currentUser(req) {
   const token = parseCookies(req)[SESSION_COOKIE];
   if (!token || !/^[0-9a-f]{64}$/.test(token)) return null;
   const row = db.prepare(`
-    SELECT u.id, u.username, u.display_name, u.role, s.token_hash
+    SELECT u.id, u.username, u.display_name, u.role, u.must_change_password, s.token_hash
     FROM sessions s JOIN users u ON u.id = s.user_id
     WHERE s.token_hash = ? AND s.expires_at > ?`).get(sha256(token), Date.now());
   if (!row) return null;
-  return { id: row.id, username: row.username, displayName: row.display_name, role: row.role, tokenHash: row.token_hash };
+  return {
+    id: row.id, username: row.username, displayName: row.display_name, role: row.role,
+    mustChangePassword: row.must_change_password === 1, tokenHash: row.token_hash,
+  };
 }
 
 const publicUser = (user) =>
-  user ? { id: user.id, username: user.username, displayName: user.displayName, role: user.role } : null;
+  user ? { id: user.id, username: user.username, displayName: user.displayName, role: user.role, mustChangePassword: user.mustChangePassword } : null;
 
 /* -------------------------------------------------------- login limiter */
 
@@ -407,25 +509,67 @@ function getNominee(id) {
   return nominee;
 }
 
-/** Phiếu của một tài khoản, gom theo hạng mục: tổng phiếu, phiếu cho từng đề cử, lần bầu gần nhất và lúc được bầu tiếp. */
+/* ----------------------------------------------------------------- lượt */
+
+const roundEnd = (roundStart) => new Date(Date.parse(roundStart) + VOTE_COOLDOWN_MS).toISOString();
+
+/** Lượt đang mở ở một hạng mục của một tài khoản (null nếu lượt trước đã hết hoặc chưa bầu lần nào). */
+function activeRound(userId, categoryId) {
+  const { start } = db.prepare('SELECT MAX(round_start) AS start FROM votes WHERE user_id = ? AND category_id = ?').get(userId, categoryId);
+  if (!start || Date.parse(start) + VOTE_COOLDOWN_MS <= Date.now()) return null;
+  const rows = db.prepare('SELECT nominee_id, value FROM votes WHERE user_id = ? AND category_id = ? AND round_start = ?').all(userId, categoryId, start);
+  return buildRound(start, rows);
+}
+
+function buildRound(start, rows) {
+  const round = { startAt: start, endsAt: roundEnd(start), up: [], down: [] };
+  for (const row of rows) (row.value > 0 ? round.up : round.down).push(row.nominee_id);
+  return round;
+}
+
+/**
+ * Phiếu của một tài khoản, gom theo hạng mục:
+ * { total, byNominee: { [id]: { up, down } }, round: { startAt, endsAt, up: [id], down: [id] } | null }.
+ * total/byNominee tính mọi lượt; round là lượt đang mở (còn trong VOTE_COOLDOWN_HOURS giờ).
+ */
 function voteStatus(userId) {
-  const rows = db.prepare(`
-    SELECT category_id, nominee_id, COUNT(*) AS n, MAX(created_at) AS last
-    FROM votes WHERE user_id = ? GROUP BY category_id, nominee_id`).all(userId);
+  const rows = db.prepare('SELECT category_id, nominee_id, value, round_start FROM votes WHERE user_id = ? ORDER BY round_start').all(userId);
   const out = {};
+  const latestStart = {};
   for (const row of rows) {
-    const status = out[row.category_id] || (out[row.category_id] = { total: 0, byNominee: {}, lastNomineeId: null, lastVoteAt: null, nextVoteAt: null });
-    status.total += row.n;
-    status.byNominee[row.nominee_id] = row.n;
-    if (!status.lastVoteAt || row.last > status.lastVoteAt) {
-      status.lastVoteAt = row.last;
-      status.lastNomineeId = row.nominee_id;
-    }
+    const status = out[row.category_id] || (out[row.category_id] = { total: 0, byNominee: {}, round: null });
+    const mine = status.byNominee[row.nominee_id] || (status.byNominee[row.nominee_id] = { up: 0, down: 0 });
+    status.total += 1;
+    if (row.value > 0) mine.up += 1; else mine.down += 1;
+    latestStart[row.category_id] = row.round_start;
   }
-  for (const status of Object.values(out)) {
-    status.nextVoteAt = new Date(Date.parse(status.lastVoteAt) + VOTE_COOLDOWN_MS).toISOString();
+  for (const [categoryId, start] of Object.entries(latestStart)) {
+    if (Date.parse(start) + VOTE_COOLDOWN_MS <= Date.now()) continue;
+    out[categoryId].round = buildRound(start, rows.filter((r) => String(r.category_id) === categoryId && r.round_start === start));
   }
   return out;
+}
+
+/** Kiểm tra một phiếu có hợp lệ trong lượt hiện tại không; ném HttpError nếu không. */
+function assertVoteAllowed(round, nomineeId, value) {
+  if (!round) return;
+  const wait = formatWait(Date.parse(round.endsAt) - Date.now());
+  if (round.up.includes(nomineeId)) {
+    throw new HttpError(409, value > 0
+      ? `Lượt này bạn đã “TAO chọn” đề cử này rồi. Lượt mới sau ${wait}.`
+      : 'Bạn đã “TAO chọn” đề cử này trong lượt này nên không thể “TAO không chọn”.');
+  }
+  if (round.down.includes(nomineeId)) {
+    throw new HttpError(409, value < 0
+      ? `Lượt này bạn đã “TAO không chọn” đề cử này rồi. Lượt mới sau ${wait}.`
+      : 'Bạn đã “TAO không chọn” đề cử này trong lượt này nên không thể “TAO chọn”.');
+  }
+  if (value > 0 && round.up.length >= ROUND_RULES.up) {
+    throw new HttpError(429, `Lượt này bạn đã dùng hết ${ROUND_RULES.up} phiếu “TAO chọn” ở hạng mục này. Lượt mới sau ${wait}.`);
+  }
+  if (value < 0 && round.down.length >= ROUND_RULES.down) {
+    throw new HttpError(429, `Lượt này bạn đã dùng hết ${ROUND_RULES.down} phiếu “TAO không chọn” ở hạng mục này. Lượt mới sau ${wait}.`);
+  }
 }
 
 function formatWait(ms) {
@@ -441,11 +585,13 @@ function getUserRow(id) {
   return user;
 }
 
-function createUser({ username, displayName, password, role }) {
+// mustChange: mật khẩu do người khác đặt (file seed, quản trị viên) → mời người dùng đổi khi đăng nhập.
+function createUser({ username, displayName, password, role, mustChange = true }) {
   const exists = db.prepare('SELECT 1 FROM users WHERE username = ?').get(username);
   if (exists) throw new HttpError(409, `Tên đăng nhập "${username}" đã tồn tại.`);
-  const info = db.prepare('INSERT INTO users(username, display_name, password_hash, role, created_at) VALUES(?, ?, ?, ?, ?)')
-    .run(username, displayName, hashPassword(password), role, now());
+  const info = db.prepare(`INSERT INTO users(username, display_name, password_hash, role, must_change_password, created_at)
+                           VALUES(?, ?, ?, ?, ?, ?)`)
+    .run(username, displayName, hashPassword(password), role, mustChange ? 1 : 0, now());
   return Number(info.lastInsertRowid);
 }
 
@@ -464,6 +610,7 @@ route('GET', '/api/state', {}, ({ user }) => ({
   user: publicUser(user),
   votingOpen: isVotingOpen(),
   cooldownHours: VOTE_COOLDOWN_HOURS,
+  roundRules: ROUND_RULES,
   serverTime: now(),
   categories: loadCategories(),
   myVotes: user ? voteStatus(user.id) : {},
@@ -478,7 +625,7 @@ route('POST', '/api/login', {}, ({ req, body }) => {
   if (failureCount(pairKey) >= 8 || failureCount(ip) >= 60) {
     throw new HttpError(429, 'Bạn thử sai quá nhiều lần. Vui lòng đợi khoảng 10 phút rồi thử lại.');
   }
-  const row = db.prepare('SELECT id, username, display_name, role, password_hash FROM users WHERE username = ?').get(username);
+  const row = db.prepare('SELECT id, username, display_name, role, password_hash, must_change_password FROM users WHERE username = ?').get(username);
   const ok = verifyPassword(password.slice(0, 128), row ? row.password_hash : DUMMY_HASH) && Boolean(row);
   if (!ok) {
     recordFailure(pairKey);
@@ -488,7 +635,12 @@ route('POST', '/api/login', {}, ({ req, body }) => {
   loginFailures.delete(pairKey);
   return {
     headers: { 'Set-Cookie': createSession(req, row.id) },
-    body: { user: { id: row.id, username: row.username, displayName: row.display_name, role: row.role } },
+    body: {
+      user: {
+        id: row.id, username: row.username, displayName: row.display_name, role: row.role,
+        mustChangePassword: row.must_change_password === 1,
+      },
+    },
   };
 });
 
@@ -503,7 +655,8 @@ route('POST', '/api/password', { auth: 'user' }, ({ user, body }) => {
     throw new HttpError(400, 'Mật khẩu hiện tại không đúng.');
   }
   const next = cleanPassword(body.next, 'Mật khẩu mới');
-  db.prepare('UPDATE users SET password_hash = ? WHERE id = ?').run(hashPassword(next), user.id);
+  if (next === body.current) throw new HttpError(400, 'Mật khẩu mới phải khác mật khẩu hiện tại.');
+  db.prepare('UPDATE users SET password_hash = ?, must_change_password = 0 WHERE id = ?').run(hashPassword(next), user.id);
   db.prepare('DELETE FROM sessions WHERE user_id = ? AND token_hash <> ?').run(user.id, user.tokenHash);
   if (user.username === 'admin') fs.rm(ADMIN_PASSWORD_FILE, { force: true }, () => {});
   return { ok: true };
@@ -515,26 +668,32 @@ route('POST', '/api/vote', { auth: 'user' }, ({ user, body }) => {
   const categoryId = toId(body.categoryId);
   const nominee = getNominee(toId(body.nomineeId));
   if (nominee.category_id !== categoryId) throw new HttpError(400, 'Đề cử không thuộc hạng mục này.');
-  // Kiểm tra thời gian chờ và ghi phiếu chạy liền nhau (đồng bộ) nên không thể bầu lọt 2 phiếu cùng lúc.
-  const { last } = db.prepare('SELECT MAX(created_at) AS last FROM votes WHERE user_id = ? AND category_id = ?').get(user.id, categoryId);
-  if (last) {
-    const wait = Date.parse(last) + VOTE_COOLDOWN_MS - Date.now();
-    if (wait > 0) throw new HttpError(429, `Bạn vừa bình chọn hạng mục này. Có thể bình chọn tiếp sau ${formatWait(wait)}.`);
-  }
-  db.prepare('INSERT INTO votes(user_id, category_id, nominee_id, created_at) VALUES(?, ?, ?, ?)')
-    .run(user.id, categoryId, nominee.id, now());
-  return { categoryId, nomineeId: nominee.id, status: voteStatus(user.id)[categoryId], serverTime: now() };
+  if (body.value !== 1 && body.value !== -1) throw new HttpError(400, 'Phiếu phải là “TAO chọn” (1) hoặc “TAO không chọn” (-1).');
+  // Kiểm tra và ghi phiếu chạy liền nhau (đồng bộ) nên không thể bầu lọt phiếu thừa khi bấm cùng lúc.
+  const round = activeRound(user.id, categoryId);
+  assertVoteAllowed(round, nominee.id, body.value);
+  const at = now();
+  db.prepare('INSERT INTO votes(user_id, category_id, nominee_id, value, round_start, created_at) VALUES(?, ?, ?, ?, ?, ?)')
+    .run(user.id, categoryId, nominee.id, body.value, round ? round.startAt : at, at);
+  return { categoryId, nomineeId: nominee.id, value: body.value, status: voteStatus(user.id)[categoryId], serverTime: at };
 });
 
 // --- quản trị
 
 route('GET', '/api/admin/results', { auth: 'admin' }, () => {
+  // score = số phiếu "TAO chọn" trừ số phiếu "TAO không chọn".
   const counts = new Map(
-    db.prepare('SELECT nominee_id, COUNT(*) AS votes FROM votes GROUP BY nominee_id').all().map((r) => [r.nominee_id, r.votes]),
+    db.prepare(`SELECT nominee_id, SUM(value) AS score, SUM(value > 0) AS up, SUM(value < 0) AS down
+                FROM votes GROUP BY nominee_id`).all().map((r) => [r.nominee_id, r]),
   );
   const categories = loadCategories().map((cat) => {
-    const nominees = cat.nominees.map((n) => ({ id: n.id, name: n.name, image: n.image, votes: counts.get(n.id) || 0 }));
-    return { id: cat.id, slug: cat.slug, name: cat.name, totalVotes: nominees.reduce((s, n) => s + n.votes, 0), nominees };
+    const nominees = cat.nominees.map((n) => {
+      const c = counts.get(n.id) || { score: 0, up: 0, down: 0 };
+      return { id: n.id, name: n.name, image: n.image, score: c.score, up: c.up, down: c.down };
+    });
+    const up = nominees.reduce((s, n) => s + n.up, 0);
+    const down = nominees.reduce((s, n) => s + n.down, 0);
+    return { id: cat.id, slug: cat.slug, name: cat.name, totalVotes: up + down, up, down, nominees };
   });
   const voters = db.prepare(`
     SELECT u.id, u.username, u.display_name AS displayName,
@@ -544,12 +703,15 @@ route('GET', '/api/admin/results', { auth: 'admin' }, () => {
   return {
     votingOpen: isVotingOpen(),
     cooldownHours: VOTE_COOLDOWN_HOURS,
+    roundRules: ROUND_RULES,
     categories,
     voters,
     totals: {
       accounts: voters.length,
       participated: voters.filter((v) => v.votes > 0).length,
       votes: categories.reduce((s, c) => s + c.totalVotes, 0),
+      up: categories.reduce((s, c) => s + c.up, 0),
+      down: categories.reduce((s, c) => s + c.down, 0),
     },
     generatedAt: now(),
   };
@@ -557,10 +719,26 @@ route('GET', '/api/admin/results', { auth: 'admin' }, () => {
 
 route('GET', '/api/admin/users', { auth: 'admin' }, () => ({
   users: db.prepare(`
-    SELECT u.id, u.username, u.display_name AS displayName, u.role, u.created_at AS createdAt, COUNT(v.id) AS votes
+    SELECT u.id, u.username, u.display_name AS displayName, u.role, u.created_at AS createdAt,
+           u.must_change_password = 1 AS mustChangePassword, COUNT(v.id) AS votes
     FROM users u LEFT JOIN votes v ON v.user_id = u.id
-    GROUP BY u.id ORDER BY u.role = 'admin' DESC, u.username`).all(),
+    GROUP BY u.id ORDER BY u.role = 'admin' DESC, u.username`).all()
+    .map((u) => ({ ...u, mustChangePassword: u.mustChangePassword === 1 })),
 }));
+
+route('POST', '/api/admin/users/sync', { auth: 'admin' }, () => syncUsersFromFile());
+
+// Đổi tên đăng nhập / tên hiển thị của một tài khoản. Phiên đăng nhập gắn theo id nên người dùng không bị đăng xuất.
+route('PUT', '/api/admin/users/:id', { auth: 'admin' }, ({ params, body }) => {
+  const target = getUserRow(params.id);
+  const username = body.username === undefined ? target.username : cleanUsername(body.username);
+  const displayName = body.displayName === undefined ? target.display_name : cleanText(body.displayName, 80, 'Tên hiển thị');
+  if (username !== target.username && db.prepare('SELECT 1 FROM users WHERE username = ?').get(username)) {
+    throw new HttpError(409, `Tên đăng nhập "${username}" đã tồn tại.`);
+  }
+  db.prepare('UPDATE users SET username = ?, display_name = ? WHERE id = ?').run(username, displayName, target.id);
+  return { id: target.id, username, displayName };
+});
 
 route('POST', '/api/admin/users', { auth: 'admin' }, ({ body }) => {
   const username = cleanUsername(body.username);
@@ -592,10 +770,11 @@ route('POST', '/api/admin/users/bulk', { auth: 'admin', limit: 256 * 1024 }, ({ 
   return { created, skipped };
 });
 
-route('POST', '/api/admin/users/:id/password', { auth: 'admin' }, ({ params, body }) => {
+route('POST', '/api/admin/users/:id/password', { auth: 'admin' }, ({ user, params, body }) => {
   const target = getUserRow(params.id);
+  if (target.id === user.id) throw new HttpError(400, 'Đổi mật khẩu của chính bạn ở tab Cài đặt.');
   const password = body.password ? cleanPassword(body.password) : generatePassword(target.role === 'admin' ? 12 : 8);
-  db.prepare('UPDATE users SET password_hash = ? WHERE id = ?').run(hashPassword(password), target.id);
+  db.prepare('UPDATE users SET password_hash = ?, must_change_password = 1 WHERE id = ?').run(hashPassword(password), target.id);
   db.prepare('DELETE FROM sessions WHERE user_id = ?').run(target.id);
   return { created: [{ username: target.username, displayName: target.display_name, password, role: target.role }] };
 });
@@ -752,6 +931,17 @@ function handleStatic(req, res, pathname) {
 }
 
 /* --------------------------------------------------------------- server */
+
+/* ------------------------------------------------------------- khởi động */
+
+seedIfEmpty();
+ensureAdmin();
+{
+  const { created, skipped } = syncUsersFromFile();
+  if (created.length) console.log(`✓ Đã tạo ${created.length} tài khoản từ seed/users.json`);
+  for (const s of skipped) console.warn(`! seed/users.json: bỏ qua "${s.username}" — ${s.reason}`);
+}
+db.prepare('DELETE FROM sessions WHERE expires_at < ?').run(Date.now());
 
 const server = http.createServer(async (req, res) => {
   let pathname = '/';

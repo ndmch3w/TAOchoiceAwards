@@ -140,6 +140,7 @@ button:disabled { cursor: not-allowed; }
   font-size: 14px;
 }
 .user-menu-list a:hover, .user-menu-list button:hover { background: var(--soft); }
+.menu-flag { margin-left: 8px; padding: 1px 7px; border-radius: 100px; background: var(--gold); color: var(--ink); font-size: 10px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; vertical-align: 1px; }
 
 main { padding-top: var(--header-h); min-height: 80vh; }
 main:focus { outline: none; }
@@ -289,7 +290,7 @@ main:focus { outline: none; }
 .nominee-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
-  gap: 76px 0;
+  gap: 120px 0;
   padding-top: 36px;
   border-top: 1px solid var(--line);
 }
@@ -303,8 +304,10 @@ main:focus { outline: none; }
 .nominee-desc { font-size: 13px; color: var(--faint); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
 .nominee-body { position: relative; margin-left: 16px; }
 .nominee-media { display: block; width: 100%; }
-.nominee-vote { position: absolute; left: 50%; bottom: -20px; width: 88%; transform: translateX(-50%); }
+.nominee-vote { position: absolute; left: 50%; bottom: -66px; width: 88%; transform: translateX(-50%); }
 .nominee.is-voted .portrait { outline: 3px solid var(--ink); outline-offset: -3px; }
+.nominee.is-rejected .portrait { outline: 3px solid var(--red-dark); outline-offset: -3px; }
+.nominee.is-rejected .portrait img { filter: grayscale(1); opacity: 0.75; }
 
 .portrait { position: relative; aspect-ratio: 4 / 5; overflow: hidden; background: var(--soft); container-type: inline-size; }
 .portrait img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s; }
@@ -320,30 +323,39 @@ main:focus { outline: none; }
 .tone-4 { background: #e6ede3; }
 .tone-5 { background: #eee6f0; }
 
+/* Hai nút "TAO chọn" / "TAO không chọn" xếp dọc, đè lên mép dưới ảnh. */
+.vote-row { display: flex; flex-direction: column; gap: 6px; }
 .vote-btn {
   display: flex;
+  flex: 1 1 0;
+  min-width: 0;
   align-items: center;
   justify-content: center;
-  gap: 7px;
-  width: 100%;
+  gap: 6px;
   height: 40px;
+  padding: 0 8px;
   border: 1px solid #e4e4e4;
   border-radius: 100px;
   background: var(--white);
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 500;
   white-space: nowrap;
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
   transition: background-color 0.15s, color 0.15s, border-color 0.15s;
 }
-.vote-icon { color: var(--red); font-size: 13px; }
-.vote-btn:hover:not(:disabled) { background: var(--ink); border-color: var(--ink); color: var(--white); }
-.vote-btn.is-voted { background: var(--ink); border-color: var(--ink); color: var(--white); font-weight: 600; }
-.vote-btn.is-voted .vote-icon { color: var(--gold); }
+.vote-icon { font-size: 12px; }
+.vote-up .vote-icon { color: var(--red); }
+.vote-down .vote-icon { color: var(--muted); }
+.vote-up:hover:not(:disabled) { background: var(--ink); border-color: var(--ink); color: var(--white); }
+.vote-down:hover:not(:disabled) { background: var(--red-dark); border-color: var(--red-dark); color: var(--white); }
+.vote-btn:hover:not(:disabled) .vote-icon { color: inherit; }
 .vote-btn:disabled { background: var(--soft); border-color: var(--soft); color: var(--muted); box-shadow: none; }
 .vote-btn:disabled .vote-icon { display: none; }
-.vote-btn.is-voted:disabled { background: var(--ink); border-color: var(--ink); color: var(--white); box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06); }
-.vote-btn.is-voted:disabled .vote-icon { display: inline; }
+/* Đã bầu kiểu này cho đề cử trong lượt hiện tại. */
+.vote-btn.is-picked:disabled { color: var(--white); font-weight: 600; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06); }
+.vote-up.is-picked:disabled { background: var(--ink); border-color: var(--ink); }
+.vote-down.is-picked:disabled { background: var(--red-dark); border-color: var(--red-dark); }
+.vote-btn.is-picked:disabled .vote-icon { display: inline; color: var(--gold); }
 .countdown { font-variant-numeric: tabular-nums; white-space: nowrap; }
 .vote-btn .countdown { margin-left: -3px; font-weight: 600; color: var(--ink-soft); }
 
@@ -449,7 +461,8 @@ main:has(.cat-page) + .site-footer { margin-top: 0; }
 .nominee-detail { display: grid; grid-template-columns: minmax(0, 300px) 1fr; gap: 28px; padding: 26px; }
 .nominee-detail-text { display: flex; flex-direction: column; gap: 14px; padding: 12px 20px 0 0; min-width: 0; }
 .nominee-detail-desc { flex: 1; color: var(--ink-soft); white-space: pre-line; overflow-wrap: anywhere; }
-.nominee-detail .vote-btn { height: 46px; }
+.nominee-detail .vote-row { flex-direction: row; }
+.nominee-detail .vote-btn { height: 46px; font-size: 14px; }
 
 .toast {
   position: fixed;
@@ -525,6 +538,7 @@ main:has(.cat-page) + .site-footer { margin-top: 0; }
 .rank-no { font-size: 12px; color: var(--faint); font-variant-numeric: tabular-nums; }
 .rank-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .rank-row.is-top .rank-name { font-weight: 700; }
+.rank-row.is-negative .rank-count { color: var(--red-dark); }
 .rank-tag { margin-left: 8px; padding: 2px 7px; border-radius: 100px; background: var(--gold); font-size: 10px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; vertical-align: 1px; }
 .rank-bar { height: 10px; }
 .rank-bar span { display: block; height: 100%; min-width: 2px; background: var(--ink); border-radius: 0 4px 4px 0; }
@@ -541,6 +555,9 @@ main:has(.cat-page) + .site-footer { margin-top: 0; }
 .table td.actions .btn { margin-left: 6px; }
 .badge { display: inline-block; padding: 2px 9px; border-radius: 100px; background: var(--soft); font-size: 11px; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; }
 .badge-admin { background: var(--ink); color: var(--white); }
+.badge-warn { background: var(--gold); color: var(--ink); }
+.table tr.is-editing td { background: var(--soft); }
+.user-edit { display: flex; flex-direction: column; gap: 12px; padding: 6px 0; }
 .meter { display: inline-block; width: 90px; height: 4px; margin-right: 10px; border-radius: 4px; background: var(--line); vertical-align: middle; overflow: hidden; }
 .meter span { display: block; height: 100%; background: var(--ink); border-radius: 4px; }
 
@@ -600,13 +617,15 @@ main:has(.cat-page) + .site-footer { margin-top: 0; }
   .cat-grid { grid-template-columns: 1fr 1fr; }
   .cat-tile { min-height: 150px; padding: 16px 14px; }
   .cat-tile-arrow { top: 12px; right: 14px; }
-  .nominee-grid { grid-template-columns: 1fr 1fr; gap: 60px 0; }
+  .nominee-grid { grid-template-columns: 1fr 1fr; gap: 106px 0; }
   .nominee { padding-right: 10px; }
   .nominee-head { padding: 0 0 16px 30px; }
   .nominee-no { left: 9px; }
   .nominee-name { font-size: 15px; }
   .nominee-body { margin-left: 10px; }
-  .vote-btn { font-size: 13px; }
+  .vote-btn { height: 38px; }
+  .nominee-vote { bottom: -62px; }
+  .nominee-detail .vote-row { flex-direction: column; }
   .nominee-detail { grid-template-columns: 1fr; gap: 16px; padding: 18px; }
   .nominee-detail-media { max-width: 220px; }
   .nominee-detail-text { padding: 0; }

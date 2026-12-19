@@ -59,7 +59,8 @@
     <form class="dialog-body" id="passwordForm">
       <button type="button" class="dialog-close" data-close aria-label="Đóng">×</button>
       <h2 id="passwordTitle">Đổi mật khẩu</h2>
-      <label class="field">
+      <p class="dialog-hint" id="passwordHint" hidden>Bạn đang dùng mật khẩu do ban tổ chức cấp. Hãy đặt mật khẩu của riêng bạn để không ai khác đăng nhập được vào tài khoản này.</p>
+      <label class="field" id="passwordCurrentField">
         <span>Mật khẩu hiện tại</span>
         <input name="current" type="password" autocomplete="current-password" required>
       </label>
@@ -67,8 +68,13 @@
         <span>Mật khẩu mới (ít nhất 6 ký tự)</span>
         <input name="next" type="password" autocomplete="new-password" minlength="6" required>
       </label>
+      <label class="field">
+        <span>Nhập lại mật khẩu mới</span>
+        <input name="confirm" type="password" autocomplete="new-password" minlength="6" required>
+      </label>
       <p class="form-error" id="passwordError" role="alert" hidden></p>
       <button type="submit" class="btn btn-solid btn-block">Lưu mật khẩu mới</button>
+      <button type="button" class="btn btn-block" id="passwordLater" hidden>Để sau</button>
     </form>
   </dialog>
 

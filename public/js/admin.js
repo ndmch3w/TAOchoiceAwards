@@ -17,6 +17,7 @@ let panel = null;          // vùng nội dung của tab đang mở
 let renderToken = 0;       // tránh ghi đè khi đổi tab trong lúc đang tải
 let selectedCategoryId = null;
 let lastCredentials = null;
+let editingUserId = null;  // tài khoản đang mở form sửa ở tab Tài khoản
 
 async function refreshState() {
   const data = await api('GET', '/api/state');
@@ -124,27 +125,29 @@ function tile(label, value, extra) {
     h('p', { class: `tile-value${typeof value === 'string' ? ' is-text' : ''}` }, value, extra && h('small', null, ` ${extra}`)));
 }
 
+/* Điểm = số phiếu "TAO chọn" trừ số phiếu "TAO không chọn"; có thể âm. */
+const signed = (n) => (n > 0 ? `+${n}` : String(n));
+
 function resultCard(cat, index) {
-  const sorted = [...cat.nominees].sort((a, b) => b.votes - a.votes);
-  const max = sorted.length ? sorted[0].votes : 0;
+  const sorted = [...cat.nominees].sort((a, b) => b.score - a.score || b.up - a.up);
+  const max = sorted.length ? Math.max(0, sorted[0].score) : 0;
   const rows = sorted.map((nominee, i) => {
-    const share = cat.totalVotes ? Math.round((nominee.votes / cat.totalVotes) * 100) : 0;
-    const isTop = max > 0 && nominee.votes === max;
+    const isTop = max > 0 && nominee.score === max;
     const bar = h('span');
-    bar.style.width = max ? `${(nominee.votes / max) * 100}%` : '0';
+    bar.style.width = max ? `${(Math.max(0, nominee.score) / max) * 100}%` : '0';
     return h('li', {
-      class: `rank-row${isTop ? ' is-top' : ''}`,
-      title: `${nominee.name}: ${nominee.votes} phiếu (${share}% của hạng mục)`,
+      class: `rank-row${isTop ? ' is-top' : ''}${nominee.score < 0 ? ' is-negative' : ''}`,
+      title: `${nominee.name}: ${signed(nominee.score)} điểm (${nominee.up} “TAO chọn”, ${nominee.down} “TAO không chọn”)`,
     },
       h('span', { class: 'rank-no' }, String(i + 1)),
       h('span', { class: 'rank-name' }, nominee.name, isTop && h('span', { class: 'rank-tag' }, 'Dẫn đầu')),
-      h('span', { class: 'rank-bar' }, nominee.votes > 0 && bar),
-      h('span', { class: 'rank-count' }, String(nominee.votes), h('small', null, `${share}%`)));
+      h('span', { class: 'rank-bar' }, nominee.score > 0 && bar),
+      h('span', { class: 'rank-count' }, signed(nominee.score), h('small', null, `♥ ${nominee.up} · ✕ ${nominee.down}`)));
   });
   return h('section', { class: 'card' },
     h('div', { class: 'card-head' },
       h('h2', null, `${pad2(index + 1)} · ${cat.name}`),
-      h('span', { class: 'card-meta' }, `${cat.totalVotes} phiếu · ${cat.nominees.length} đề cử`)),
+      h('span', { class: 'card-meta' }, `${cat.totalVotes} phiếu (♥ ${cat.up} · ✕ ${cat.down}) · ${cat.nominees.length} đề cử`)),
     h('ol', { class: 'rank' }, rows),
     cat.totalVotes === 0 && h('p', { class: 'rank-empty' }, 'Chưa có phiếu nào cho hạng mục này.'));
 }
@@ -165,13 +168,13 @@ async function renderResults(token) {
     h('div', { class: 'tiles' },
       tile('Tài khoản bình chọn', data.totals.accounts),
       tile('Đã tham gia', data.totals.participated, `/ ${data.totals.accounts}`),
-      tile('Tổng số phiếu', data.totals.votes),
+      tile('Tổng số phiếu', data.totals.votes, `♥ ${data.totals.up} · ✕ ${data.totals.down}`),
       tile('Cổng bình chọn', data.votingOpen ? 'Đang mở' : 'Đã đóng')),
     h('div', { class: 'results-grid' }, data.categories.map(resultCard)),
     h('section', { class: 'card' },
       h('div', { class: 'card-head' },
         h('h2', null, 'Tiến độ theo tài khoản'),
-        h('span', { class: 'card-meta' }, `Mỗi tài khoản bầu được 1 phiếu mỗi hạng mục sau mỗi ${data.cooldownHours} giờ · không hiện ai bầu cho đề cử nào`)),
+        h('span', { class: 'card-meta' }, `Mỗi lượt ${data.cooldownHours} giờ, mỗi hạng mục: tối đa ${data.roundRules.up} phiếu “TAO chọn” (+1) và ${data.roundRules.down} phiếu “TAO không chọn” (−1) · không hiện ai bầu cho đề cử nào`)),
       voters.length === 0
         ? h('p', { class: 'rank-empty' }, 'Chưa có tài khoản bình chọn nào. Tạo tài khoản ở tab “Tài khoản”.')
         : h('div', { class: 'table-wrap' },
@@ -434,6 +437,9 @@ function credentialsBox() {
 async function renderUsers(token) {
   const { users } = await api('GET', '/api/admin/users');
   if (token !== renderToken) return;
+  // Quản trị viên lên đầu, còn lại xếp tự nhiên: user2 trước user10.
+  const collator = new Intl.Collator('vi', { numeric: true });
+  users.sort((a, b) => (b.role === 'admin') - (a.role === 'admin') || collator.compare(a.username, b.username));
 
   const createForm = h('form', {
     onsubmit: async (event) => {
@@ -485,26 +491,78 @@ async function renderUsers(token) {
       h('button', { type: 'submit', class: 'btn btn-small btn-solid' }, 'Tạo hàng loạt'),
       h('span', { class: 'panel-note' }, 'Mật khẩu được sinh tự động cho từng tài khoản.')));
 
-  const rows = users.map((u) => h('tr', null,
+  // Form sửa nằm ngay trong dòng của tài khoản: tên đăng nhập, tên hiển thị, mật khẩu mới.
+  function editRow(u) {
+    const isMe = u.id === me.id;
+    const error = h('p', { class: 'form-error', role: 'alert', hidden: true });
+    const form = h('form', {
+      class: 'user-edit',
+      onsubmit: async (event) => {
+        event.preventDefault();
+        const f = event.currentTarget.elements;
+        error.hidden = true;
+        try {
+          const username = f.username.value.trim().toLowerCase();
+          const displayName = f.displayName.value.trim();
+          if (username !== u.username || displayName !== (u.displayName || '')) {
+            await api('PUT', `/api/admin/users/${u.id}`, { username, displayName });
+            if (isMe) { me.username = username; me.displayName = displayName; renderUserArea(); }
+          }
+          if (!isMe && f.password.value) {
+            const result = await api('POST', `/api/admin/users/${u.id}/password`, { password: f.password.value });
+            lastCredentials = { created: result.created, skipped: [] };
+          }
+          editingUserId = null;
+          toast('Đã lưu tài khoản.', 'ok');
+          openTab('tai-khoan');
+        } catch (err) {
+          error.textContent = err.message;
+          error.hidden = false;
+        }
+      },
+    },
+      h('div', { class: 'form-grid' },
+        h('label', { class: 'field' }, h('span', null, 'Tên đăng nhập'),
+          h('input', { name: 'username', type: 'text', required: true, value: u.username, autocapitalize: 'none', spellcheck: false, autocomplete: 'off' })),
+        h('label', { class: 'field' }, h('span', null, 'Tên hiển thị'),
+          h('input', { name: 'displayName', type: 'text', maxLength: 80, value: u.displayName || '', autocomplete: 'off' })),
+        isMe
+          ? h('p', { class: 'panel-note' }, 'Mật khẩu của chính bạn đổi ở tab Cài đặt.')
+          : h('label', { class: 'field' }, h('span', null, 'Mật khẩu mới'),
+            h('input', { name: 'password', type: 'text', minLength: 6, placeholder: 'Để trống = giữ nguyên', autocomplete: 'off' }))),
+      error,
+      h('div', { class: 'form-actions' },
+        h('button', { type: 'submit', class: 'btn btn-small btn-solid' }, 'Lưu'),
+        !isMe && h('button', {
+          type: 'button', class: 'btn btn-small',
+          onclick: async () => {
+            if (!confirm(`Tạo mật khẩu ngẫu nhiên cho “${u.username}”?\nMật khẩu cũ sẽ không dùng được nữa.`)) return;
+            try {
+              const result = await api('POST', `/api/admin/users/${u.id}/password`, {});
+              lastCredentials = { created: result.created, skipped: [] };
+              editingUserId = null;
+              openTab('tai-khoan');
+            } catch (err) {
+              fail(err);
+            }
+          },
+        }, 'Tạo mật khẩu ngẫu nhiên'),
+        h('button', { type: 'button', class: 'btn btn-small', onclick: () => { editingUserId = null; openTab('tai-khoan'); } }, 'Huỷ'),
+        !isMe && h('span', { class: 'panel-note' }, 'Đặt mật khẩu mới sẽ đăng xuất tài khoản này và mời họ đổi lại khi đăng nhập.')));
+    return h('tr', { class: 'is-editing' }, h('td', { colSpan: 7 }, form));
+  }
+
+  const rows = users.map((u) => (u.id === editingUserId ? editRow(u) : h('tr', null,
     h('td', null, u.username),
     h('td', null, u.displayName || '—'),
     h('td', null, h('span', { class: `badge${u.role === 'admin' ? ' badge-admin' : ''}` }, u.role === 'admin' ? 'Quản trị' : 'Bình chọn')),
+    h('td', null, u.mustChangePassword
+      ? h('span', { class: 'badge badge-warn', title: 'Vẫn dùng mật khẩu do file hoặc quản trị viên đặt' }, 'Mặc định')
+      : h('span', { class: 'panel-note' }, 'Đã tự đặt')),
     h('td', { class: 'num' }, u.role === 'admin' ? '—' : String(u.votes)),
     h('td', null, formatTime(u.createdAt)),
     h('td', { class: 'actions' },
-      u.id !== me.id && h('button', {
-        type: 'button', class: 'btn btn-small',
-        onclick: async () => {
-          if (!confirm(`Cấp mật khẩu mới cho “${u.username}”?\nMật khẩu cũ sẽ không dùng được nữa.`)) return;
-          try {
-            const result = await api('POST', `/api/admin/users/${u.id}/password`, {});
-            lastCredentials = { created: result.created, skipped: [] };
-            openTab('tai-khoan');
-          } catch (err) {
-            fail(err);
-          }
-        },
-      }, 'Cấp lại mật khẩu'),
+      h('button', { type: 'button', class: 'btn btn-small', onclick: () => { editingUserId = u.id; openTab('tai-khoan'); } }, 'Sửa'),
       u.id !== me.id && h('button', {
         type: 'button', class: 'btn btn-small btn-danger',
         onclick: async () => {
@@ -517,7 +575,27 @@ async function renderUsers(token) {
             fail(err);
           }
         },
-      }, 'Xoá'))));
+      }, 'Xoá')))));
+
+  const pending = users.filter((u) => u.mustChangePassword).length;
+  const syncCard = h('section', { class: 'card' },
+    h('div', { class: 'card-head' }, h('h2', null, 'Đồng bộ từ file')),
+    h('div', { class: 'switch-row' },
+      h('p', null, 'Tạo các tài khoản mới vừa thêm vào seed/users.json (kể cả khi tăng số tài khoản khách) mà không cần khởi động lại máy chủ. ',
+        'Tài khoản đã tạo, đã đổi tên hoặc đã xoá sẽ không bị tạo lại hay ghi đè.'),
+      h('button', {
+        type: 'button', class: 'btn btn-small',
+        onclick: async () => {
+          try {
+            const result = await api('POST', '/api/admin/users/sync', {});
+            if (result.created.length === 0 && result.skipped.length === 0) return toast('Không có tài khoản mới trong file.');
+            lastCredentials = result;
+            openTab('tai-khoan');
+          } catch (err) {
+            fail(err);
+          }
+        },
+      }, 'Đồng bộ')));
 
   panel.replaceChildren(
     credentialsBox(),
@@ -525,13 +603,15 @@ async function renderUsers(token) {
       h('section', { class: 'card' }, h('div', { class: 'card-head' }, h('h2', null, 'Tạo tài khoản')), createForm),
       h('section', { class: 'card' }, h('div', { class: 'card-head' }, h('h2', null, 'Tạo nhanh nhiều tài khoản')), bulkForm)),
     h('section', { class: 'card' },
-      h('div', { class: 'card-head' }, h('h2', null, 'Danh sách tài khoản'), h('span', { class: 'card-meta' }, `${users.length} tài khoản`)),
+      h('div', { class: 'card-head' }, h('h2', null, 'Danh sách tài khoản'),
+        h('span', { class: 'card-meta' }, `${users.length} tài khoản · ${pending} còn dùng mật khẩu mặc định`)),
       h('div', { class: 'table-wrap' },
         h('table', { class: 'table' },
           h('thead', null, h('tr', null,
-            h('th', null, 'Tên đăng nhập'), h('th', null, 'Tên hiển thị'), h('th', null, 'Loại'),
+            h('th', null, 'Tên đăng nhập'), h('th', null, 'Tên hiển thị'), h('th', null, 'Loại'), h('th', null, 'Mật khẩu'),
             h('th', { class: 'num' }, 'Số phiếu đã bầu'), h('th', null, 'Ngày tạo'), h('th', null, ''))),
-          h('tbody', null, rows)))));
+          h('tbody', null, rows)))),
+    syncCard);
 }
 
 /* -------------------------------------------------------------- cài đặt */
